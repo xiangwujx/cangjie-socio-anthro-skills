@@ -5,7 +5,7 @@ description: |
 source_book: 拉德克利夫—布朗《安达曼岛人》LY
 source_chapter: 合规说明；材料范围
 tags: [radcliffe-brown, method, evidence, cangjie]
-related_skills: [cangjie-ethnography-as-argument, cangjie-island-context]
+related_skills: [cangjie-ethnography-as-argument]
 ---
 
 # 笔记的选择性：写下的就是选的

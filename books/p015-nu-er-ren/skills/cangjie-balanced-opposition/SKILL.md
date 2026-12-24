@@ -5,7 +5,7 @@ description: |
 source_book: 埃文斯—普里查德《努尔人》LY
 source_chapter: 第四章；第五章
 tags: [evans-pritchard, opposition, structure, cangjie]
-related_skills: [cangjie-fission-fusion, cangjie-structural-time]
+related_skills: [cangjie-fission-fusion]
 ---
 
 # 平衡对立：结构里的稳定器
