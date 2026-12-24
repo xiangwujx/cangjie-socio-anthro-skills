@@ -12,8 +12,8 @@
 | 4 | 亨利·列斐伏尔《空间的生产》 | 已蒸馏 10 张 | `books/p004-kong-jian-de-sheng-chan/` |
 | 5 | 伯格&卢克曼《现实的社会建构》 | 已蒸馏 9 张 | `books/p005-xian-shi-de-she-hui-jian-gou/` |
 | 6 | 克利福德·格尔茨《地方知识》 | 已蒸馏 11 张 | `books/p006-di-fang-zhi-shi/` |
-| 7 | 克利福德·格尔茨《文化的解释》 | 待蒸馏 | `books/p007-wen-hua-de-jie-shi/` |
-| 8 | 克洛德·列维-施特劳斯《忧郁的热带》 | 待蒸馏 | `books/p008-you-yu-de-re-dai/` |
+| 7 | 克利福德·格尔茨《文化的解释》 | 已蒸馏 10 张 | `books/p007-wen-hua-de-jie-shi/` |
+| 8 | 克洛德·列维-施特劳斯《忧郁的热带》 | 已蒸馏 10 张 | `books/p008-you-yu-de-re-dai/` |
 | 9 | 克洛德·列维-施特劳斯《结构人类学》 | 待蒸馏 | `books/p009-jie-gou-ren-lei-xue/` |
 | 10 | 列维-布留尔《原始思维》 | 待蒸馏 | `books/p010-yuan-shi-si-wei/` |
 | 11 | 卡尔·曼海姆《意识形态与乌托邦》 | 待蒸馏 | `books/p011-yi-shi-xing-tai-yu-wu-tuo/` |
