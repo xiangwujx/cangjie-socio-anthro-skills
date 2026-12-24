@@ -70,7 +70,7 @@
 | 62 | 费孝通《乡土中国》 | 待蒸馏 | `books/p062-xiang-tu-zhong-guo/` |
 | 63 | 赫伯特·布鲁默《符号互动论》 | 待蒸馏 | `books/p063-fu-hao-hu-dong-lun/` |
 | 64 | 迈克尔·托马塞洛《人类认知的文化起源》 | 待蒸馏 | `books/p064-ren-lei-ren-zhi-de-wen-hua/` |
-| 65 | 迈克尔·曼《社会权力的来源》 | 待蒸馏 | `books/p065-she-hui-quan-li-de-lai-yuan/` |
+| 65 | 迈克尔·曼《社会权力的来源》 | 已蒸馏 10 张 | `books/p065-she-hui-quan-li-de-lai-yuan/` |
 | 66 | 迈克尔·赫兹菲尔德《什么是人类常识》 | 待蒸馏 | `books/p066-shen-me-shi-ren-lei-chang/` |
 | 67 | 雷蒙·阿隆《知识分子的鸦片》 | 待蒸馏 | `books/p067-zhi-shi-fen-zi-de-ya-pian/` |
 | 68 | 雷蒙德·威廉斯《文化与社会》 | 待蒸馏 | `books/p068-wen-hua-yu-she-hui/` |
