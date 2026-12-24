@@ -37,9 +37,9 @@
 | 29 | 尼克拉斯·卢曼《社会的社会》 | 待蒸馏 | `books/p029-she-hui-de-she-hui/` |
 | 30 | 布罗尼斯拉夫·马林诺夫斯基《西太平洋上的航海者》 | 待蒸馏 | `books/p030-xi-tai-ping-yang-shang-de/` |
 | 31 | 布迪厄、帕斯隆《再生产》 | 待蒸馏 | `books/p031-zai-sheng-chan/` |
-| 32 | 康有为《大同书》 | 待蒸馏 | `books/p032-da-tong-shu/` |
+| 32 | 康有为《大同书》 | 已蒸馏 9 张 | `books/p032-da-tong-shu/` |
 | 33 | 拉德克利夫—布朗《安达曼岛人》 | 待蒸馏 | `books/p033-an-da-man-dao-ren/` |
-| 34 | 斐迪南·滕尼斯《共同体与社会》 | 待蒸馏 | `books/p034-gong-tong-ti-yu-she-hui/` |
+| 34 | 斐迪南·滕尼斯《共同体与社会》 | 已蒸馏 9 张 | `books/p034-gong-tong-ti-yu-she-hui/` |
 | 35 | 杰拉德·德兰蒂《共同体》 | 待蒸馏 | `books/p035-gong-tong-ti/` |
 | 36 | 查尔斯·赖特·米尔斯《社会学的想象力》 | 待蒸馏 | `books/p036-she-hui-xue-de-xiang-xiang/` |
 | 37 | 查尔斯·霍顿·库利《人类本性与社会秩序》 | 待蒸馏 | `books/p037-ren-lei-ben-xing-yu-she-hui/` |
