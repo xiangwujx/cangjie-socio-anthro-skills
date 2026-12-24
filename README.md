@@ -40,7 +40,7 @@
 | 32 | 康有为《大同书》 | 已蒸馏 9 张 | `books/p032-da-tong-shu/` |
 | 33 | 拉德克利夫—布朗《安达曼岛人》 | 待蒸馏 | `books/p033-an-da-man-dao-ren/` |
 | 34 | 斐迪南·滕尼斯《共同体与社会》 | 已蒸馏 9 张 | `books/p034-gong-tong-ti-yu-she-hui/` |
-| 35 | 杰拉德·德兰蒂《共同体》 | 待蒸馏 | `books/p035-gong-tong-ti/` |
+| 35 | 杰拉德·德兰蒂《共同体》 | 已蒸馏 10 张 | `books/p035-gong-tong-ti/` |
 | 36 | 查尔斯·赖特·米尔斯《社会学的想象力》 | 待蒸馏 | `books/p036-she-hui-xue-de-xiang-xiang/` |
 | 37 | 查尔斯·霍顿·库利《人类本性与社会秩序》 | 待蒸馏 | `books/p037-ren-lei-ben-xing-yu-she-hui/` |
 | 38 | 柯林斯、马科夫斯基《发现社会：西方社会学思想述评》 | 待蒸馏 | `books/p038-fa-xian-she-hui-xi-fang-she/` |
