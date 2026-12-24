@@ -72,7 +72,7 @@
 | 64 | 迈克尔·托马塞洛《人类认知的文化起源》 | 待蒸馏 | `books/p064-ren-lei-ren-zhi-de-wen-hua/` |
 | 65 | 迈克尔·曼《社会权力的来源》 | 已蒸馏 10 张 | `books/p065-she-hui-quan-li-de-lai-yuan/` |
 | 66 | 迈克尔·赫兹菲尔德《什么是人类常识》 | 待蒸馏 | `books/p066-shen-me-shi-ren-lei-chang/` |
-| 67 | 雷蒙·阿隆《知识分子的鸦片》 | 待蒸馏 | `books/p067-zhi-shi-fen-zi-de-ya-pian/` |
+| 67 | 雷蒙·阿隆《知识分子的鸦片》 | 已蒸馏 9 张 | `books/p067-zhi-shi-fen-zi-de-ya-pian/` |
 | 68 | 雷蒙德·威廉斯《文化与社会》 | 待蒸馏 | `books/p068-wen-hua-yu-she-hui/` |
 | 69 | 霍华德·索尔·贝克尔《局外人：越轨的社会学研究》 | 待蒸馏 | `books/p069-ju-wai-ren-yue-gui-de-she/` |
 | 70 | 马克斯·韦伯《中国的宗教》 | 待蒸馏 | `books/p070-zhong-guo-de-zong-jiao/` |
