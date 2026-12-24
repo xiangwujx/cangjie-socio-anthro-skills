@@ -30,7 +30,7 @@
 | 22 | 奥古斯特·孔德《实证哲学教程》 | 待蒸馏 | `books/p022-shi-zheng-zhe-xue-jiao-cheng/` |
 | 23 | 安东尼·吉登斯《现代性的后果》 | 待蒸馏 | `books/p023-xian-dai-xing-de-hou-guo/` |
 | 24 | 安东尼·吉登斯《社会学简史》 | 待蒸馏 | `books/p024-she-hui-xue-jian-shi/` |
-| 25 | 安东尼·吉登斯《社会的构成》 | 待蒸馏 | `books/p025-she-hui-de-gou-cheng/` |
+| 25 | 安东尼·吉登斯《社会的构成》 | 已蒸馏 9 张 | `books/p025-she-hui-de-gou-cheng/` |
 | 26 | 安德鲁·阿伯特《攸关时间：论理论与方法》 | 待蒸馏 | `books/p026-you-guan-shi-jian-lun-li/` |
 | 27 | 尤尔根·哈贝马斯《交往行动理论》 | 待蒸馏 | `books/p027-jiao-wang-xing-dong-li-lun/` |
 | 28 | 尤瓦尔·赫拉利《人类简史：从动物到上帝》 | 待蒸馏 | `books/p028-ren-lei-jian-shi-cong-dong/` |
