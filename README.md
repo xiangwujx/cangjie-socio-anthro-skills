@@ -8,8 +8,8 @@
 |---|---|---|---|
 | 1 | 中根千枝《纵式社会的人际关系》 | 已蒸馏 11 张 | `books/p001-zong-shi-she-hui-de-ren-ji/` |
 | 2 | 乔治·布朗、蒂里尔·哈里斯《抑郁的社会起源》 | 已蒸馏 12 张 | `books/p002-yi-yu-de-she-hui-qi-yuan/` |
-| 3 | 乔治·赫伯特·米德《心灵、自我与社会》 | 待蒸馏 | `books/p003-xin-ling-zi-wo-yu-she-hui/` |
-| 4 | 亨利·列斐伏尔《空间的生产》 | 待蒸馏 | `books/p004-kong-jian-de-sheng-chan/` |
+| 3 | 乔治·赫伯特·米德《心灵、自我与社会》 | 已蒸馏 11 张 | `books/p003-xin-ling-zi-wo-yu-she-hui/` |
+| 4 | 亨利·列斐伏尔《空间的生产》 | 已蒸馏 10 张 | `books/p004-kong-jian-de-sheng-chan/` |
 | 5 | 伯格&卢克曼《现实的社会建构》 | 待蒸馏 | `books/p005-xian-shi-de-she-hui-jian-gou/` |
 | 6 | 克利福德·格尔茨《地方知识》 | 待蒸馏 | `books/p006-di-fang-zhi-shi/` |
 | 7 | 克利福德·格尔茨《文化的解释》 | 待蒸馏 | `books/p007-wen-hua-de-jie-shi/` |
