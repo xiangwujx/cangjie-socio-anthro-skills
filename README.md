@@ -81,9 +81,9 @@
 | 73 | 马克斯·韦伯《经济与社会》 | 已蒸馏 10 张 | `books/p073-jing-ji-yu-she-hui/` |
 | 74 | 马塞尔·莫斯《礼物》 | 已蒸馏 9 张 | `books/p074-li-wu/` |
 | 75 | 马文·哈里斯《文化唯物主义》 | 已蒸馏 9 张 | `books/p075-wen-hua-wei-wu-zhu-yi/` |
-| 76 | 马歇尔·萨林斯《附魅世界的新科学》 | 待蒸馏 | `books/p076-fu-mei-shi-jie-de-xin-ke-xue/` |
-| 77 | 鲁思·本尼迪克特《文化模式》 | 待蒸馏 | `books/p077-wen-hua-mo-shi/` |
-| 78 | 鲁思·本尼迪克特《菊与刀》 | 待蒸馏 | `books/p078-ju-yu-dao/` |
+| 76 | 马歇尔·萨林斯《附魅世界的新科学》 | 已蒸馏 9 张 | `books/p076-fu-mei-shi-jie-de-xin-ke-xue/` |
+| 77 | 鲁思·本尼迪克特《文化模式》 | 已蒸馏 8 张 | `books/p077-wen-hua-mo-shi/` |
+| 78 | 鲁思·本尼迪克特《菊与刀》 | 已蒸馏 10 张 | `books/p078-ju-yu-dao/` |
 
 共 78 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\社会学与人类学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
 
