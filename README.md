@@ -5,7 +5,7 @@
 ## 规模总表
 
 | # | 书目 | 状态 | 目录 |
-|---|---|---|---|
+|--|--|--|--|
 | 1 | 中根千枝《纵式社会的人际关系》 | 已蒸馏 11 张 | `books/p001-zong-shi-she-hui-de-ren-ji/` |
 | 2 | 乔治·布朗、蒂里尔·哈里斯《抑郁的社会起源》 | 已蒸馏 12 张 | `books/p002-yi-yu-de-she-hui-qi-yuan/` |
 | 3 | 乔治·赫伯特·米德《心灵、自我与社会》 | 已蒸馏 11 张 | `books/p003-xin-ling-zi-wo-yu-she-hui/` |
@@ -91,3 +91,35 @@
 - 卡片遵循统一结构：`R`（原著锚点与转述）/`I`（方法论骨架）/`A1`（原著中的应用）/`A2`（触发场景）/`E`（可执行步骤）/`B`（边界），并附 `related_skills` 与审计信息。
 - 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代社会调查、政策评估与田野实务的应用须另行标注为迁移。
 - 每册索引见该册 `SKILL-INDEX.md`；总索引见 [SKILL-INDEX.md](SKILL-INDEX.md)。
+
+## 法学卷规模总表（25 册）
+
+本卷为并入本库的第二个学科卷（2026-12-24 起），源稿为「名著简牍·法学」目录（同名 .md/.docx 取 .md，按作者与书名去重），编号接续 p079 起；上表 78 行不因本卷改动。
+
+| # | 书目 | 状态 | 目录 |
+|--|--|--|--|
+| 79 | H. L. A. 哈特《法律的概念》 | 待蒸馏 | `books/p079-fa-lv-de-gai-nian/` |
+| 80 | 亨利·梅因《古代法》 | 待蒸馏 | `books/p080-gu-dai-fa/` |
+| 81 | 克劳斯·罗克辛《德国刑法学总论》 | 待蒸馏 | `books/p081-de-guo-xing-fa-xue-zong-lun/` |
+| 82 | 切萨雷·贝卡里亚《论犯罪与刑罚》 | 待蒸馏 | `books/p082-lun-fan-zui-yu-xing-fa/` |
+| 83 | 哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》 | 待蒸馏 | `books/p083-fa-lv-yu-ge-ming-xi-fang-fa-lv-chuan-tong-de-xing-cheng/` |
+| 84 | 布鲁斯·阿克曼《自由国家与社会正义》 | 待蒸馏 | `books/p084-zi-you-guo-jia-yu-she-hui-zheng-yi/` |
+| 85 | 弗里德里希·萨维尼《论立法与法理学的当代使命》 | 待蒸馏 | `books/p085-lun-li-fa-yu-fa-li-xue-di-dang-dai-shi-ming/` |
+| 86 | 张明楷《刑法学》 | 待蒸馏 | `books/p086-xing-fa-xue/` |
+| 87 | 朗·富勒《法律的道德性》 | 待蒸馏 | `books/p087-fa-lv-de-dao-de-xing/` |
+| 88 | 李·安妮·芬内尔《片与块：法律与生活中的分割与聚合》 | 待蒸馏 | `books/p088-pian-yu-kuai-fa-lv-yu-sheng-huo-zhong-de-fen-ge-yu-ju-he/` |
+| 89 | 杰里米·边沁《道德与立法原理引论》 | 待蒸馏 | `books/p089-dao-de-yu-li-fa-yuan-li-yin-lun/` |
+| 90 | 查士丁尼一世（编纂）《民法大全》 | 待蒸馏 | `books/p090-min-fa-da-quan/` |
+| 91 | 查理·路易·孟德斯鸠《论法的精神》 | 待蒸馏 | `books/p091-lun-fa-de-jing-shen/` |
+| 92 | 汉斯·凯尔森《法与国家的一般理论》 | 待蒸馏 | `books/p092-fa-yu-guo-jia-de-yi-ban-li-lun/` |
+| 93 | 汉斯·凯尔森《纯粹法理论》 | 待蒸馏 | `books/p093-chun-cui-fa-li-lun/` |
+| 94 | 滋贺秀三《中国家族法原理》 | 待蒸馏 | `books/p094-zhong-guo-jia-zu-fa-yuan-li/` |
+| 95 | 爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》 | 待蒸馏 | `books/p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi/` |
+| 96 | 瞿同祖《中国法律与中国社会》 | 待蒸馏 | `books/p096-zhong-guo-fa-lv-yu-zhong-guo-she-hui/` |
+| 97 | 约瑟夫·拉兹《法律的权威》 | 待蒸馏 | `books/p097-fa-lv-de-quan-wei/` |
+| 98 | 约翰·奥斯丁《法理学的范围》 | 待蒸馏 | `books/p098-fa-li-xue-de-fan-wei/` |
+| 99 | 罗斯科·庞德《法律与道德》 | 待蒸馏 | `books/p099-fa-lv-yu-dao-de/` |
+| 100 | 罗纳德·德沃金《法律帝国》 | 待蒸馏 | `books/p100-fa-lv-di-guo/` |
+| 101 | 罗纳德·德沃金《认真对待权利》 | 待蒸馏 | `books/p101-ren-zhen-dui-dai-quan-li/` |
+| 102 | 陈兴良《刑法的哲学》 | 待蒸馏 | `books/p102-xing-fa-de-zhe-xue/` |
+| 103 | 黄宗智《民事审判与民间调解》 | 待蒸馏 | `books/p103-min-shi-shen-pan-yu-min-jian-tiao-jie/` |

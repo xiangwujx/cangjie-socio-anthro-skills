@@ -1,0 +1,202 @@
+[
+ {
+  "idx": "p079",
+  "dir": "p079-fa-lv-de-gai-nian",
+  "label": "H. L. A. 哈特《法律的概念》",
+  "author": "H. L. A. 哈特",
+  "title": "法律的概念",
+  "src": "H. L. A. 哈特《法律的概念》.md"
+ },
+ {
+  "idx": "p080",
+  "dir": "p080-gu-dai-fa",
+  "label": "亨利·梅因《古代法》",
+  "author": "亨利·梅因",
+  "title": "古代法",
+  "src": "亨利·梅因《古代法》LY.md"
+ },
+ {
+  "idx": "p081",
+  "dir": "p081-de-guo-xing-fa-xue-zong-lun",
+  "label": "克劳斯·罗克辛《德国刑法学总论》",
+  "author": "克劳斯·罗克辛",
+  "title": "德国刑法学总论",
+  "src": "克劳斯·罗克辛《德国刑法学总论》LY.md"
+ },
+ {
+  "idx": "p082",
+  "dir": "p082-lun-fan-zui-yu-xing-fa",
+  "label": "切萨雷·贝卡里亚《论犯罪与刑罚》",
+  "author": "切萨雷·贝卡里亚",
+  "title": "论犯罪与刑罚",
+  "src": "切萨雷·贝卡里亚《论犯罪与刑罚》@.md"
+ },
+ {
+  "idx": "p083",
+  "dir": "p083-fa-lv-yu-ge-ming-xi-fang-fa-lv-chuan-tong-de-xing-cheng",
+  "label": "哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》",
+  "author": "哈罗德·J·伯尔曼",
+  "title": "法律与革命：西方法律传统的形成",
+  "src": "哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》J.md"
+ },
+ {
+  "idx": "p084",
+  "dir": "p084-zi-you-guo-jia-yu-she-hui-zheng-yi",
+  "label": "布鲁斯·阿克曼《自由国家与社会正义》",
+  "author": "布鲁斯·阿克曼",
+  "title": "自由国家与社会正义",
+  "src": "布鲁斯·阿克曼《自由国家与社会正义》LY.md"
+ },
+ {
+  "idx": "p085",
+  "dir": "p085-lun-li-fa-yu-fa-li-xue-di-dang-dai-shi-ming",
+  "label": "弗里德里希·萨维尼《论立法与法理学的当代使命》",
+  "author": "弗里德里希·萨维尼",
+  "title": "论立法与法理学的当代使命",
+  "src": "弗里德里希·萨维尼《论立法与法理学的当代使命》LY.md"
+ },
+ {
+  "idx": "p086",
+  "dir": "p086-xing-fa-xue",
+  "label": "张明楷《刑法学》",
+  "author": "张明楷",
+  "title": "刑法学",
+  "src": "张明楷《刑法学》LY.md"
+ },
+ {
+  "idx": "p087",
+  "dir": "p087-fa-lv-de-dao-de-xing",
+  "label": "朗·富勒《法律的道德性》",
+  "author": "朗·富勒",
+  "title": "法律的道德性",
+  "src": "朗·富勒《法律的道德性》LY.md"
+ },
+ {
+  "idx": "p088",
+  "dir": "p088-pian-yu-kuai-fa-lv-yu-sheng-huo-zhong-de-fen-ge-yu-ju-he",
+  "label": "李·安妮·芬内尔《片与块：法律与生活中的分割与聚合》",
+  "author": "李·安妮·芬内尔",
+  "title": "片与块：法律与生活中的分割与聚合",
+  "src": "李·安妮·芬内尔《片与块：法律与生活中的分割与聚合》LY.md"
+ },
+ {
+  "idx": "p089",
+  "dir": "p089-dao-de-yu-li-fa-yuan-li-yin-lun",
+  "label": "杰里米·边沁《道德与立法原理引论》",
+  "author": "杰里米·边沁",
+  "title": "道德与立法原理引论",
+  "src": "杰里米·边沁《道德与立法原理引论》Y.md"
+ },
+ {
+  "idx": "p090",
+  "dir": "p090-min-fa-da-quan",
+  "label": "查士丁尼一世（编纂）《民法大全》",
+  "author": "查士丁尼一世（编纂）",
+  "title": "民法大全",
+  "src": "查士丁尼一世（编纂）《民法大全》.md"
+ },
+ {
+  "idx": "p091",
+  "dir": "p091-lun-fa-de-jing-shen",
+  "label": "查理·路易·孟德斯鸠《论法的精神》",
+  "author": "查理·路易·孟德斯鸠",
+  "title": "论法的精神",
+  "src": "查理·路易·孟德斯鸠《论法的精神》Y.md"
+ },
+ {
+  "idx": "p092",
+  "dir": "p092-fa-yu-guo-jia-de-yi-ban-li-lun",
+  "label": "汉斯·凯尔森《法与国家的一般理论》",
+  "author": "汉斯·凯尔森",
+  "title": "法与国家的一般理论",
+  "src": "汉斯·凯尔森《法与国家的一般理论》LY.md"
+ },
+ {
+  "idx": "p093",
+  "dir": "p093-chun-cui-fa-li-lun",
+  "label": "汉斯·凯尔森《纯粹法理论》",
+  "author": "汉斯·凯尔森",
+  "title": "纯粹法理论",
+  "src": "汉斯·凯尔森《纯粹法理论》.md"
+ },
+ {
+  "idx": "p094",
+  "dir": "p094-zhong-guo-jia-zu-fa-yuan-li",
+  "label": "滋贺秀三《中国家族法原理》",
+  "author": "滋贺秀三",
+  "title": "中国家族法原理",
+  "src": "滋贺秀三《中国家族法原理》LY.md"
+ },
+ {
+  "idx": "p095",
+  "dir": "p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi",
+  "label": "爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》",
+  "author": "爱德华·塞缪尔·考文",
+  "title": "美利坚合众国宪法：分析与解释",
+  "src": "爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》.md"
+ },
+ {
+  "idx": "p096",
+  "dir": "p096-zhong-guo-fa-lv-yu-zhong-guo-she-hui",
+  "label": "瞿同祖《中国法律与中国社会》",
+  "author": "瞿同祖",
+  "title": "中国法律与中国社会",
+  "src": "瞿同祖《中国法律与中国社会》.md"
+ },
+ {
+  "idx": "p097",
+  "dir": "p097-fa-lv-de-quan-wei",
+  "label": "约瑟夫·拉兹《法律的权威》",
+  "author": "约瑟夫·拉兹",
+  "title": "法律的权威",
+  "src": "约瑟夫·拉兹《法律的权威》LY.md"
+ },
+ {
+  "idx": "p098",
+  "dir": "p098-fa-li-xue-de-fan-wei",
+  "label": "约翰·奥斯丁《法理学的范围》",
+  "author": "约翰·奥斯丁",
+  "title": "法理学的范围",
+  "src": "约翰·奥斯丁《法理学的范围》LY.md"
+ },
+ {
+  "idx": "p099",
+  "dir": "p099-fa-lv-yu-dao-de",
+  "label": "罗斯科·庞德《法律与道德》",
+  "author": "罗斯科·庞德",
+  "title": "法律与道德",
+  "src": "罗斯科·庞德《法律与道德》LY.md"
+ },
+ {
+  "idx": "p100",
+  "dir": "p100-fa-lv-di-guo",
+  "label": "罗纳德·德沃金《法律帝国》",
+  "author": "罗纳德·德沃金",
+  "title": "法律帝国",
+  "src": "罗纳德·德沃金《法律帝国》LY.md"
+ },
+ {
+  "idx": "p101",
+  "dir": "p101-ren-zhen-dui-dai-quan-li",
+  "label": "罗纳德·德沃金《认真对待权利》",
+  "author": "罗纳德·德沃金",
+  "title": "认真对待权利",
+  "src": "罗纳德·德沃金《认真对待权利》.md"
+ },
+ {
+  "idx": "p102",
+  "dir": "p102-xing-fa-de-zhe-xue",
+  "label": "陈兴良《刑法的哲学》",
+  "author": "陈兴良",
+  "title": "刑法的哲学",
+  "src": "陈兴良《刑法的哲学》LY.md"
+ },
+ {
+  "idx": "p103",
+  "dir": "p103-min-shi-shen-pan-yu-min-jian-tiao-jie",
+  "label": "黄宗智《民事审判与民间调解》",
+  "author": "黄宗智",
+  "title": "民事审判与民间调解",
+  "src": "黄宗智《民事审判与民间调解》LY.md"
+ }
+]
