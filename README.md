@@ -104,9 +104,9 @@
 | 82 | 切萨雷·贝卡里亚《论犯罪与刑罚》 | 已蒸馏 7 张 | `books/p082-lun-fan-zui-yu-xing-fa/` |
 | 83 | 哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》 | 已蒸馏 8 张 | `books/p083-fa-lv-yu-ge-ming-xi-fang-fa-lv-chuan-tong-de-xing-cheng/` |
 | 84 | 布鲁斯·阿克曼《自由国家与社会正义》 | 已蒸馏 7 张 | `books/p084-zi-you-guo-jia-yu-she-hui-zheng-yi/` |
-| 85 | 弗里德里希·萨维尼《论立法与法理学的当代使命》 | 待蒸馏 | `books/p085-lun-li-fa-yu-fa-li-xue-di-dang-dai-shi-ming/` |
-| 86 | 张明楷《刑法学》 | 待蒸馏 | `books/p086-xing-fa-xue/` |
-| 87 | 朗·富勒《法律的道德性》 | 待蒸馏 | `books/p087-fa-lv-de-dao-de-xing/` |
+| 85 | 弗里德里希·萨维尼《论立法与法理学的当代使命》 | 已蒸馏 7 张 | `books/p085-lun-li-fa-yu-fa-li-xue-di-dang-dai-shi-ming/` |
+| 86 | 张明楷《刑法学》 | 已蒸馏 7 张 | `books/p086-xing-fa-xue/` |
+| 87 | 朗·富勒《法律的道德性》 | 已蒸馏 7 张 | `books/p087-fa-lv-de-dao-de-xing/` |
 | 88 | 李·安妮·芬内尔《片与块：法律与生活中的分割与聚合》 | 待蒸馏 | `books/p088-pian-yu-kuai-fa-lv-yu-sheng-huo-zhong-de-fen-ge-yu-ju-he/` |
 | 89 | 杰里米·边沁《道德与立法原理引论》 | 待蒸馏 | `books/p089-dao-de-yu-li-fa-yuan-li-yin-lun/` |
 | 90 | 查士丁尼一世（编纂）《民法大全》 | 待蒸馏 | `books/p090-min-fa-da-quan/` |
