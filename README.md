@@ -1,0 +1,94 @@
+# 仓颉社会学与人类学 Skill 库
+
+本仓库按「一册一书」组织：每本书一个 `books/` 目录，内含若干 `skills/<slug>/SKILL.md` 可执行方法论卡，另附书目框架、文本边界与索引。
+
+## 规模总表
+
+| # | 书目 | 状态 | 目录 |
+|---|---|---|---|
+| 1 | 中根千枝《纵式社会的人际关系》 | 待蒸馏 | `books/p001-zong-shi-she-hui-de-ren-ji/` |
+| 2 | 乔治·布朗、蒂里尔·哈里斯《抑郁的社会起源》 | 待蒸馏 | `books/p002-yi-yu-de-she-hui-qi-yuan/` |
+| 3 | 乔治·赫伯特·米德《心灵、自我与社会》 | 待蒸馏 | `books/p003-xin-ling-zi-wo-yu-she-hui/` |
+| 4 | 亨利·列斐伏尔《空间的生产》 | 待蒸馏 | `books/p004-kong-jian-de-sheng-chan/` |
+| 5 | 伯格&卢克曼《现实的社会建构》 | 待蒸馏 | `books/p005-xian-shi-de-she-hui-jian-gou/` |
+| 6 | 克利福德·格尔茨《地方知识》 | 待蒸馏 | `books/p006-di-fang-zhi-shi/` |
+| 7 | 克利福德·格尔茨《文化的解释》 | 待蒸馏 | `books/p007-wen-hua-de-jie-shi/` |
+| 8 | 克洛德·列维-施特劳斯《忧郁的热带》 | 待蒸馏 | `books/p008-you-yu-de-re-dai/` |
+| 9 | 克洛德·列维-施特劳斯《结构人类学》 | 待蒸馏 | `books/p009-jie-gou-ren-lei-xue/` |
+| 10 | 列维-布留尔《原始思维》 | 待蒸馏 | `books/p010-yuan-shi-si-wei/` |
+| 11 | 卡尔·曼海姆《意识形态与乌托邦》 | 待蒸馏 | `books/p011-yi-shi-xing-tai-yu-wu-tuo/` |
+| 12 | 卡尔·波兰尼《大转型》 | 待蒸馏 | `books/p012-da-zhuan-xing/` |
+| 13 | 古斯塔夫·勒庞《乌合之众：大众心理研究》 | 待蒸馏 | `books/p013-wu-he-zhi-zhong-da-zhong/` |
+| 14 | 土居健郎《「依赖」的构造》 | 待蒸馏 | `books/p014-yi-lai-de-gou-zao/` |
+| 15 | 埃文斯—普里查德《努尔人》 | 待蒸馏 | `books/p015-nu-er-ren/` |
+| 16 | 埃米尔·涂尔干《社会分工论》 | 待蒸馏 | `books/p016-she-hui-fen-gong-lun/` |
+| 17 | 埃米尔·涂尔干《自杀论》 | 待蒸馏 | `books/p017-zi-sha-lun/` |
+| 18 | 埃里克森、尼尔森《人类学简史》 | 待蒸馏 | `books/p018-ren-lei-xue-jian-shi/` |
+| 19 | 塔尔科特·帕森斯《社会行动的结构》 | 待蒸馏 | `books/p019-she-hui-xing-dong-de-jie-gou/` |
+| 20 | 多琳·马西《为了空间》 | 待蒸馏 | `books/p020-wei-le-kong-jian/` |
+| 21 | 大卫·哈维《社会正义与城市》 | 待蒸馏 | `books/p021-she-hui-zheng-yi-yu-cheng/` |
+| 22 | 奥古斯特·孔德《实证哲学教程》 | 待蒸馏 | `books/p022-shi-zheng-zhe-xue-jiao-cheng/` |
+| 23 | 安东尼·吉登斯《现代性的后果》 | 待蒸馏 | `books/p023-xian-dai-xing-de-hou-guo/` |
+| 24 | 安东尼·吉登斯《社会学简史》 | 待蒸馏 | `books/p024-she-hui-xue-jian-shi/` |
+| 25 | 安东尼·吉登斯《社会的构成》 | 待蒸馏 | `books/p025-she-hui-de-gou-cheng/` |
+| 26 | 安德鲁·阿伯特《攸关时间：论理论与方法》 | 待蒸馏 | `books/p026-you-guan-shi-jian-lun-li/` |
+| 27 | 尤尔根·哈贝马斯《交往行动理论》 | 待蒸馏 | `books/p027-jiao-wang-xing-dong-li-lun/` |
+| 28 | 尤瓦尔·赫拉利《人类简史：从动物到上帝》 | 待蒸馏 | `books/p028-ren-lei-jian-shi-cong-dong/` |
+| 29 | 尼克拉斯·卢曼《社会的社会》 | 待蒸馏 | `books/p029-she-hui-de-she-hui/` |
+| 30 | 布罗尼斯拉夫·马林诺夫斯基《西太平洋上的航海者》 | 待蒸馏 | `books/p030-xi-tai-ping-yang-shang-de/` |
+| 31 | 布迪厄、帕斯隆《再生产》 | 待蒸馏 | `books/p031-zai-sheng-chan/` |
+| 32 | 康有为《大同书》 | 待蒸馏 | `books/p032-da-tong-shu/` |
+| 33 | 拉德克利夫—布朗《安达曼岛人》 | 待蒸馏 | `books/p033-an-da-man-dao-ren/` |
+| 34 | 斐迪南·滕尼斯《共同体与社会》 | 待蒸馏 | `books/p034-gong-tong-ti-yu-she-hui/` |
+| 35 | 杰拉德·德兰蒂《共同体》 | 待蒸馏 | `books/p035-gong-tong-ti/` |
+| 36 | 查尔斯·赖特·米尔斯《社会学的想象力》 | 待蒸馏 | `books/p036-she-hui-xue-de-xiang-xiang/` |
+| 37 | 查尔斯·霍顿·库利《人类本性与社会秩序》 | 待蒸馏 | `books/p037-ren-lei-ben-xing-yu-she-hui/` |
+| 38 | 柯林斯、马科夫斯基《发现社会：西方社会学思想述评》 | 待蒸馏 | `books/p038-fa-xian-she-hui-xi-fang-she/` |
+| 39 | 柳田国男《日本传说集》 | 待蒸馏 | `books/p039-ri-ben-chuan-shuo-ji/` |
+| 40 | 柳田国男《远野物语》 | 待蒸馏 | `books/p040-yuan-ye-wu-yu/` |
+| 41 | 格奥尔格·齐美尔《社会学：关于社会交往形式的考察》 | 待蒸馏 | `books/p041-she-hui-xue-guan-yu-she-hui/` |
+| 42 | 格奥尔格·齐美尔《货币哲学》 | 待蒸馏 | `books/p042-huo-bi-zhe-xue/` |
+| 43 | 欧文·戈夫曼《日常生活中的自我呈现》 | 待蒸馏 | `books/p043-ri-chang-sheng-huo-zhong-de/` |
+| 44 | 温德尔·贝尔《未来研究的基础》 | 待蒸馏 | `books/p044-wei-lai-yan-jiu-de-ji-chu/` |
+| 45 | 爱德华·W·萨义德《东方学》 | 待蒸馏 | `books/p045-dong-fang-xue/` |
+| 46 | 玛丽·道格拉斯《洁净与危险》 | 待蒸馏 | `books/p046-jie-jing-yu-wei-xian/` |
+| 47 | 玛格丽特·米德《萨摩亚人的成年》 | 待蒸馏 | `books/p047-sa-mo-ya-ren-de-cheng-nian/` |
+| 48 | 皮埃尔·布尔迪厄《区分：判断力的社会批判》 | 待蒸馏 | `books/p048-qu-fen-pan-duan-li-de-she/` |
+| 49 | 皮埃尔·布尔迪厄《学术人》 | 待蒸馏 | `books/p049-xue-shu-ren/` |
+| 50 | 皮埃尔·布尔迪厄《实践感》 | 待蒸馏 | `books/p050-shi-jian-gan/` |
+| 51 | 简·雅各布斯《美国大城市的死与生》 | 待蒸馏 | `books/p051-mei-guo-da-cheng-shi-de-si/` |
+| 52 | 罗伯特·E.帕克《城市社会学》 | 待蒸馏 | `books/p052-cheng-shi-she-hui-xue/` |
+| 53 | 罗伯特·K.默顿《社会理论与社会结构》 | 待蒸馏 | `books/p053-she-hui-li-lun-yu-she-hui/` |
+| 54 | 罗伯特·K.默顿《科学社会学》 | 待蒸馏 | `books/p054-ke-xue-she-hui-xue/` |
+| 55 | 翟学伟《人伦、耻感与关系向度》 | 待蒸馏 | `books/p055-ren-lun-chi-gan-yu-guan-xi/` |
+| 56 | 翟学伟《关系、权力与“报”的运作》 | 待蒸馏 | `books/p056-guan-xi-quan-li-yu-bao-de/` |
+| 57 | 詹姆斯·乔治·弗雷泽《金枝》 | 待蒸馏 | `books/p057-jin-zhi/` |
+| 58 | 让-弗朗索瓦·利奥塔《后现代状况》 | 待蒸馏 | `books/p058-hou-xian-dai-zhuang-kuang/` |
+| 59 | 让·埃蒂安、亨利·孟德拉斯《多维视域下的社会学手册》 | 待蒸馏 | `books/p059-duo-wei-shi-yu-xia-de-she/` |
+| 60 | 让·鲍德里亚《拟像与仿真》 | 待蒸馏 | `books/p060-ni-xiang-yu-fang-zhen/` |
+| 61 | 贝特朗·德·茹弗内尔《预测的艺术》 | 待蒸馏 | `books/p061-yu-ce-de-yi-shu/` |
+| 62 | 费孝通《乡土中国》 | 待蒸馏 | `books/p062-xiang-tu-zhong-guo/` |
+| 63 | 赫伯特·布鲁默《符号互动论》 | 待蒸馏 | `books/p063-fu-hao-hu-dong-lun/` |
+| 64 | 迈克尔·托马塞洛《人类认知的文化起源》 | 待蒸馏 | `books/p064-ren-lei-ren-zhi-de-wen-hua/` |
+| 65 | 迈克尔·曼《社会权力的来源》 | 待蒸馏 | `books/p065-she-hui-quan-li-de-lai-yuan/` |
+| 66 | 迈克尔·赫兹菲尔德《什么是人类常识》 | 待蒸馏 | `books/p066-shen-me-shi-ren-lei-chang/` |
+| 67 | 雷蒙·阿隆《知识分子的鸦片》 | 待蒸馏 | `books/p067-zhi-shi-fen-zi-de-ya-pian/` |
+| 68 | 雷蒙德·威廉斯《文化与社会》 | 待蒸馏 | `books/p068-wen-hua-yu-she-hui/` |
+| 69 | 霍华德·索尔·贝克尔《局外人：越轨的社会学研究》 | 待蒸馏 | `books/p069-ju-wai-ren-yue-gui-de-she/` |
+| 70 | 马克斯·韦伯《中国的宗教》 | 待蒸馏 | `books/p070-zhong-guo-de-zong-jiao/` |
+| 71 | 马克斯·韦伯《学术与政治》 | 待蒸馏 | `books/p071-xue-shu-yu-zheng-zhi/` |
+| 72 | 马克斯·韦伯《新教伦理与资本主义精神》 | 待蒸馏 | `books/p072-xin-jiao-lun-li-yu-zi-ben/` |
+| 73 | 马克斯·韦伯《经济与社会》 | 待蒸馏 | `books/p073-jing-ji-yu-she-hui/` |
+| 74 | 马塞尔·莫斯《礼物》 | 待蒸馏 | `books/p074-li-wu/` |
+| 75 | 马文·哈里斯《文化唯物主义》 | 待蒸馏 | `books/p075-wen-hua-wei-wu-zhu-yi/` |
+| 76 | 马歇尔·萨林斯《附魅世界的新科学》 | 待蒸馏 | `books/p076-fu-mei-shi-jie-de-xin-ke-xue/` |
+| 77 | 鲁思·本尼迪克特《文化模式》 | 待蒸馏 | `books/p077-wen-hua-mo-shi/` |
+| 78 | 鲁思·本尼迪克特《菊与刀》 | 待蒸馏 | `books/p078-ju-yu-dao/` |
+
+共 78 本。底本为 `E:\吴翔\书籍\哲学书\名著简牍\社会学与人类学\` 下的解析稿（.md 优先，同名 .md/.docx 取 .md）。
+
+## 使用说明
+
+- 卡片遵循统一结构：`R`（原著锚点与转述）/`I`（方法论骨架）/`A1`（原著中的应用）/`A2`（触发场景）/`E`（可执行步骤）/`B`（边界），并附 `related_skills` 与审计信息。
+- 原著解释与当代操作化严格分开：R 段为解析稿的中文转述，不是逐字引文；当代社会调查、政策评估与田野实务的应用须另行标注为迁移。
+- 每册索引见该册 `SKILL-INDEX.md`；总索引见 [SKILL-INDEX.md](SKILL-INDEX.md)。

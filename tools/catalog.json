@@ -1,0 +1,626 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-zong-shi-she-hui-de-ren-ji",
+  "label": "中根千枝《纵式社会的人际关系》",
+  "author": "中根千枝",
+  "title": "纵式社会的人际关系",
+  "src": "中根千枝《纵式社会的人际关系》SY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-yi-yu-de-she-hui-qi-yuan",
+  "label": "乔治·布朗、蒂里尔·哈里斯《抑郁的社会起源》",
+  "author": "乔治·布朗、蒂里尔·哈里斯",
+  "title": "抑郁的社会起源",
+  "src": "乔治·布朗、蒂里尔·哈里斯《抑郁的社会起源》Y.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-xin-ling-zi-wo-yu-she-hui",
+  "label": "乔治·赫伯特·米德《心灵、自我与社会》",
+  "author": "乔治·赫伯特·米德",
+  "title": "心灵、自我与社会",
+  "src": "乔治·赫伯特·米德《心灵、自我与社会》Y.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-kong-jian-de-sheng-chan",
+  "label": "亨利·列斐伏尔《空间的生产》",
+  "author": "亨利·列斐伏尔",
+  "title": "空间的生产",
+  "src": "亨利·列斐伏尔《空间的生产》LY.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-xian-shi-de-she-hui-jian-gou",
+  "label": "伯格&卢克曼《现实的社会建构》",
+  "author": "伯格&卢克曼",
+  "title": "现实的社会建构",
+  "src": "伯格&卢克曼《现实的社会建构》LY.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-di-fang-zhi-shi",
+  "label": "克利福德·格尔茨《地方知识》",
+  "author": "克利福德·格尔茨",
+  "title": "地方知识",
+  "src": "克利福德·格尔茨《地方知识》SY.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-wen-hua-de-jie-shi",
+  "label": "克利福德·格尔茨《文化的解释》",
+  "author": "克利福德·格尔茨",
+  "title": "文化的解释",
+  "src": "克利福德·格尔茨《文化的解释》.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-you-yu-de-re-dai",
+  "label": "克洛德·列维-施特劳斯《忧郁的热带》",
+  "author": "克洛德·列维-施特劳斯",
+  "title": "忧郁的热带",
+  "src": "克洛德·列维-施特劳斯《忧郁的热带》.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-jie-gou-ren-lei-xue",
+  "label": "克洛德·列维-施特劳斯《结构人类学》",
+  "author": "克洛德·列维-施特劳斯",
+  "title": "结构人类学",
+  "src": "克洛德·列维-施特劳斯《结构人类学》Y.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-yuan-shi-si-wei",
+  "label": "列维-布留尔《原始思维》",
+  "author": "列维-布留尔",
+  "title": "原始思维",
+  "src": "列维-布留尔《原始思维》LY.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-yi-shi-xing-tai-yu-wu-tuo",
+  "label": "卡尔·曼海姆《意识形态与乌托邦》",
+  "author": "卡尔·曼海姆",
+  "title": "意识形态与乌托邦",
+  "src": "卡尔·曼海姆《意识形态与乌托邦》SY.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-da-zhuan-xing",
+  "label": "卡尔·波兰尼《大转型》",
+  "author": "卡尔·波兰尼",
+  "title": "大转型",
+  "src": "卡尔·波兰尼《大转型》.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-wu-he-zhi-zhong-da-zhong",
+  "label": "古斯塔夫·勒庞《乌合之众：大众心理研究》",
+  "author": "古斯塔夫·勒庞",
+  "title": "乌合之众：大众心理研究",
+  "src": "古斯塔夫·勒庞《乌合之众：大众心理研究》.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-yi-lai-de-gou-zao",
+  "label": "土居健郎《「依赖」的构造》",
+  "author": "土居健郎",
+  "title": "「依赖」的构造",
+  "src": "土居健郎《「依赖」的构造》SY.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-nu-er-ren",
+  "label": "埃文斯—普里查德《努尔人》",
+  "author": "埃文斯—普里查德",
+  "title": "努尔人",
+  "src": "埃文斯—普里查德《努尔人》LY.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-she-hui-fen-gong-lun",
+  "label": "埃米尔·涂尔干《社会分工论》",
+  "author": "埃米尔·涂尔干",
+  "title": "社会分工论",
+  "src": "埃米尔·涂尔干《社会分工论》Y.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-zi-sha-lun",
+  "label": "埃米尔·涂尔干《自杀论》",
+  "author": "埃米尔·涂尔干",
+  "title": "自杀论",
+  "src": "埃米尔·涂尔干《自杀论》Y.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-ren-lei-xue-jian-shi",
+  "label": "埃里克森、尼尔森《人类学简史》",
+  "author": "埃里克森、尼尔森",
+  "title": "人类学简史",
+  "src": "埃里克森、尼尔森《人类学简史》J.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-she-hui-xing-dong-de-jie-gou",
+  "label": "塔尔科特·帕森斯《社会行动的结构》",
+  "author": "塔尔科特·帕森斯",
+  "title": "社会行动的结构",
+  "src": "塔尔科特·帕森斯《社会行动的结构》Y.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-wei-le-kong-jian",
+  "label": "多琳·马西《为了空间》",
+  "author": "多琳·马西",
+  "title": "为了空间",
+  "src": "多琳·马西《为了空间》LY.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-she-hui-zheng-yi-yu-cheng",
+  "label": "大卫·哈维《社会正义与城市》",
+  "author": "大卫·哈维",
+  "title": "社会正义与城市",
+  "src": "大卫·哈维《社会正义与城市》LY.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-shi-zheng-zhe-xue-jiao-cheng",
+  "label": "奥古斯特·孔德《实证哲学教程》",
+  "author": "奥古斯特·孔德",
+  "title": "实证哲学教程",
+  "src": "奥古斯特·孔德《实证哲学教程》Y.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-xian-dai-xing-de-hou-guo",
+  "label": "安东尼·吉登斯《现代性的后果》",
+  "author": "安东尼·吉登斯",
+  "title": "现代性的后果",
+  "src": "安东尼·吉登斯《现代性的后果》LY.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-she-hui-xue-jian-shi",
+  "label": "安东尼·吉登斯《社会学简史》",
+  "author": "安东尼·吉登斯",
+  "title": "社会学简史",
+  "src": "安东尼·吉登斯《社会学简史》J.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-she-hui-de-gou-cheng",
+  "label": "安东尼·吉登斯《社会的构成》",
+  "author": "安东尼·吉登斯",
+  "title": "社会的构成",
+  "src": "安东尼·吉登斯《社会的构成》.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-you-guan-shi-jian-lun-li",
+  "label": "安德鲁·阿伯特《攸关时间：论理论与方法》",
+  "author": "安德鲁·阿伯特",
+  "title": "攸关时间：论理论与方法",
+  "src": "安德鲁·阿伯特《攸关时间：论理论与方法》.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-jiao-wang-xing-dong-li-lun",
+  "label": "尤尔根·哈贝马斯《交往行动理论》",
+  "author": "尤尔根·哈贝马斯",
+  "title": "交往行动理论",
+  "src": "尤尔根·哈贝马斯《交往行动理论》Y.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-ren-lei-jian-shi-cong-dong",
+  "label": "尤瓦尔·赫拉利《人类简史：从动物到上帝》",
+  "author": "尤瓦尔·赫拉利",
+  "title": "人类简史：从动物到上帝",
+  "src": "尤瓦尔·赫拉利《人类简史：从动物到上帝》.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-she-hui-de-she-hui",
+  "label": "尼克拉斯·卢曼《社会的社会》",
+  "author": "尼克拉斯·卢曼",
+  "title": "社会的社会",
+  "src": "尼克拉斯·卢曼《社会的社会》LY.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-xi-tai-ping-yang-shang-de",
+  "label": "布罗尼斯拉夫·马林诺夫斯基《西太平洋上的航海者》",
+  "author": "布罗尼斯拉夫·马林诺夫斯基",
+  "title": "西太平洋上的航海者",
+  "src": "布罗尼斯拉夫·马林诺夫斯基《西太平洋上的航海者》.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-zai-sheng-chan",
+  "label": "布迪厄、帕斯隆《再生产》",
+  "author": "布迪厄、帕斯隆",
+  "title": "再生产",
+  "src": "布迪厄、帕斯隆《再生产》Y.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-da-tong-shu",
+  "label": "康有为《大同书》",
+  "author": "康有为",
+  "title": "大同书",
+  "src": "康有为《大同书》.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-an-da-man-dao-ren",
+  "label": "拉德克利夫—布朗《安达曼岛人》",
+  "author": "拉德克利夫—布朗",
+  "title": "安达曼岛人",
+  "src": "拉德克利夫—布朗《安达曼岛人》LY.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-gong-tong-ti-yu-she-hui",
+  "label": "斐迪南·滕尼斯《共同体与社会》",
+  "author": "斐迪南·滕尼斯",
+  "title": "共同体与社会",
+  "src": "斐迪南·滕尼斯《共同体与社会》.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-gong-tong-ti",
+  "label": "杰拉德·德兰蒂《共同体》",
+  "author": "杰拉德·德兰蒂",
+  "title": "共同体",
+  "src": "杰拉德·德兰蒂《共同体》.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-she-hui-xue-de-xiang-xiang",
+  "label": "查尔斯·赖特·米尔斯《社会学的想象力》",
+  "author": "查尔斯·赖特·米尔斯",
+  "title": "社会学的想象力",
+  "src": "查尔斯·赖特·米尔斯《社会学的想象力》Y.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-ren-lei-ben-xing-yu-she-hui",
+  "label": "查尔斯·霍顿·库利《人类本性与社会秩序》",
+  "author": "查尔斯·霍顿·库利",
+  "title": "人类本性与社会秩序",
+  "src": "查尔斯·霍顿·库利《人类本性与社会秩序》Y.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-fa-xian-she-hui-xi-fang-she",
+  "label": "柯林斯、马科夫斯基《发现社会：西方社会学思想述评》",
+  "author": "柯林斯、马科夫斯基",
+  "title": "发现社会：西方社会学思想述评",
+  "src": "柯林斯、马科夫斯基《发现社会：西方社会学思想述评》.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-ri-ben-chuan-shuo-ji",
+  "label": "柳田国男《日本传说集》",
+  "author": "柳田国男",
+  "title": "日本传说集",
+  "src": "柳田国男《日本传说集》FY.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-yuan-ye-wu-yu",
+  "label": "柳田国男《远野物语》",
+  "author": "柳田国男",
+  "title": "远野物语",
+  "src": "柳田国男《远野物语》FY.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-she-hui-xue-guan-yu-she-hui",
+  "label": "格奥尔格·齐美尔《社会学：关于社会交往形式的考察》",
+  "author": "格奥尔格·齐美尔",
+  "title": "社会学：关于社会交往形式的考察",
+  "src": "格奥尔格·齐美尔《社会学：关于社会交往形式的考察》LY.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-huo-bi-zhe-xue",
+  "label": "格奥尔格·齐美尔《货币哲学》",
+  "author": "格奥尔格·齐美尔",
+  "title": "货币哲学",
+  "src": "格奥尔格·齐美尔《货币哲学》Y.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-ri-chang-sheng-huo-zhong-de",
+  "label": "欧文·戈夫曼《日常生活中的自我呈现》",
+  "author": "欧文·戈夫曼",
+  "title": "日常生活中的自我呈现",
+  "src": "欧文·戈夫曼《日常生活中的自我呈现》Y.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-wei-lai-yan-jiu-de-ji-chu",
+  "label": "温德尔·贝尔《未来研究的基础》",
+  "author": "温德尔·贝尔",
+  "title": "未来研究的基础",
+  "src": "温德尔·贝尔《未来研究的基础》.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-dong-fang-xue",
+  "label": "爱德华·W·萨义德《东方学》",
+  "author": "爱德华·W·萨义德",
+  "title": "东方学",
+  "src": "爱德华·W·萨义德《东方学》LY.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-jie-jing-yu-wei-xian",
+  "label": "玛丽·道格拉斯《洁净与危险》",
+  "author": "玛丽·道格拉斯",
+  "title": "洁净与危险",
+  "src": "玛丽·道格拉斯《洁净与危险》Y.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-sa-mo-ya-ren-de-cheng-nian",
+  "label": "玛格丽特·米德《萨摩亚人的成年》",
+  "author": "玛格丽特·米德",
+  "title": "萨摩亚人的成年",
+  "src": "玛格丽特·米德《萨摩亚人的成年》LY.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-qu-fen-pan-duan-li-de-she",
+  "label": "皮埃尔·布尔迪厄《区分：判断力的社会批判》",
+  "author": "皮埃尔·布尔迪厄",
+  "title": "区分：判断力的社会批判",
+  "src": "皮埃尔·布尔迪厄《区分：判断力的社会批判》Y.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-xue-shu-ren",
+  "label": "皮埃尔·布尔迪厄《学术人》",
+  "author": "皮埃尔·布尔迪厄",
+  "title": "学术人",
+  "src": "皮埃尔·布尔迪厄《学术人》LY.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-shi-jian-gan",
+  "label": "皮埃尔·布尔迪厄《实践感》",
+  "author": "皮埃尔·布尔迪厄",
+  "title": "实践感",
+  "src": "皮埃尔·布尔迪厄《实践感》LY.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-mei-guo-da-cheng-shi-de-si",
+  "label": "简·雅各布斯《美国大城市的死与生》",
+  "author": "简·雅各布斯",
+  "title": "美国大城市的死与生",
+  "src": "简·雅各布斯《美国大城市的死与生》LY.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-cheng-shi-she-hui-xue",
+  "label": "罗伯特·E.帕克《城市社会学》",
+  "author": "罗伯特·E.帕克",
+  "title": "城市社会学",
+  "src": "罗伯特·E.帕克《城市社会学》LY.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-she-hui-li-lun-yu-she-hui",
+  "label": "罗伯特·K.默顿《社会理论与社会结构》",
+  "author": "罗伯特·K.默顿",
+  "title": "社会理论与社会结构",
+  "src": "罗伯特·K.默顿《社会理论与社会结构》LY.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-ke-xue-she-hui-xue",
+  "label": "罗伯特·K.默顿《科学社会学》",
+  "author": "罗伯特·K.默顿",
+  "title": "科学社会学",
+  "src": "罗伯特·K.默顿《科学社会学》LY.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-ren-lun-chi-gan-yu-guan-xi",
+  "label": "翟学伟《人伦、耻感与关系向度》",
+  "author": "翟学伟",
+  "title": "人伦、耻感与关系向度",
+  "src": "翟学伟《人伦、耻感与关系向度》LY.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-guan-xi-quan-li-yu-bao-de",
+  "label": "翟学伟《关系、权力与“报”的运作》",
+  "author": "翟学伟",
+  "title": "关系、权力与“报”的运作",
+  "src": "翟学伟《关系、权力与“报”的运作》LY.md"
+ },
+ {
+  "idx": "p057",
+  "dir": "p057-jin-zhi",
+  "label": "詹姆斯·乔治·弗雷泽《金枝》",
+  "author": "詹姆斯·乔治·弗雷泽",
+  "title": "金枝",
+  "src": "詹姆斯·乔治·弗雷泽《金枝》.md"
+ },
+ {
+  "idx": "p058",
+  "dir": "p058-hou-xian-dai-zhuang-kuang",
+  "label": "让-弗朗索瓦·利奥塔《后现代状况》",
+  "author": "让-弗朗索瓦·利奥塔",
+  "title": "后现代状况",
+  "src": "让-弗朗索瓦·利奥塔《后现代状况》LY.md"
+ },
+ {
+  "idx": "p059",
+  "dir": "p059-duo-wei-shi-yu-xia-de-she",
+  "label": "让·埃蒂安、亨利·孟德拉斯《多维视域下的社会学手册》",
+  "author": "让·埃蒂安、亨利·孟德拉斯",
+  "title": "多维视域下的社会学手册",
+  "src": "让·埃蒂安、亨利·孟德拉斯《多维视域下的社会学手册》LY.md"
+ },
+ {
+  "idx": "p060",
+  "dir": "p060-ni-xiang-yu-fang-zhen",
+  "label": "让·鲍德里亚《拟像与仿真》",
+  "author": "让·鲍德里亚",
+  "title": "拟像与仿真",
+  "src": "让·鲍德里亚《拟像与仿真》LY.md"
+ },
+ {
+  "idx": "p061",
+  "dir": "p061-yu-ce-de-yi-shu",
+  "label": "贝特朗·德·茹弗内尔《预测的艺术》",
+  "author": "贝特朗·德·茹弗内尔",
+  "title": "预测的艺术",
+  "src": "贝特朗·德·茹弗内尔《预测的艺术》.md"
+ },
+ {
+  "idx": "p062",
+  "dir": "p062-xiang-tu-zhong-guo",
+  "label": "费孝通《乡土中国》",
+  "author": "费孝通",
+  "title": "乡土中国",
+  "src": "费孝通《乡土中国》LY.md"
+ },
+ {
+  "idx": "p063",
+  "dir": "p063-fu-hao-hu-dong-lun",
+  "label": "赫伯特·布鲁默《符号互动论》",
+  "author": "赫伯特·布鲁默",
+  "title": "符号互动论",
+  "src": "赫伯特·布鲁默《符号互动论》LY.md"
+ },
+ {
+  "idx": "p064",
+  "dir": "p064-ren-lei-ren-zhi-de-wen-hua",
+  "label": "迈克尔·托马塞洛《人类认知的文化起源》",
+  "author": "迈克尔·托马塞洛",
+  "title": "人类认知的文化起源",
+  "src": "迈克尔·托马塞洛《人类认知的文化起源》.md"
+ },
+ {
+  "idx": "p065",
+  "dir": "p065-she-hui-quan-li-de-lai-yuan",
+  "label": "迈克尔·曼《社会权力的来源》",
+  "author": "迈克尔·曼",
+  "title": "社会权力的来源",
+  "src": "迈克尔·曼《社会权力的来源》.md"
+ },
+ {
+  "idx": "p066",
+  "dir": "p066-shen-me-shi-ren-lei-chang",
+  "label": "迈克尔·赫兹菲尔德《什么是人类常识》",
+  "author": "迈克尔·赫兹菲尔德",
+  "title": "什么是人类常识",
+  "src": "迈克尔·赫兹菲尔德《什么是人类常识》.md"
+ },
+ {
+  "idx": "p067",
+  "dir": "p067-zhi-shi-fen-zi-de-ya-pian",
+  "label": "雷蒙·阿隆《知识分子的鸦片》",
+  "author": "雷蒙·阿隆",
+  "title": "知识分子的鸦片",
+  "src": "雷蒙·阿隆《知识分子的鸦片》LY.md"
+ },
+ {
+  "idx": "p068",
+  "dir": "p068-wen-hua-yu-she-hui",
+  "label": "雷蒙德·威廉斯《文化与社会》",
+  "author": "雷蒙德·威廉斯",
+  "title": "文化与社会",
+  "src": "雷蒙德·威廉斯《文化与社会》SY.md"
+ },
+ {
+  "idx": "p069",
+  "dir": "p069-ju-wai-ren-yue-gui-de-she",
+  "label": "霍华德·索尔·贝克尔《局外人：越轨的社会学研究》",
+  "author": "霍华德·索尔·贝克尔",
+  "title": "局外人：越轨的社会学研究",
+  "src": "霍华德·索尔·贝克尔《局外人：越轨的社会学研究》Y.md"
+ },
+ {
+  "idx": "p070",
+  "dir": "p070-zhong-guo-de-zong-jiao",
+  "label": "马克斯·韦伯《中国的宗教》",
+  "author": "马克斯·韦伯",
+  "title": "中国的宗教",
+  "src": "马克斯·韦伯《中国的宗教》LY.md"
+ },
+ {
+  "idx": "p071",
+  "dir": "p071-xue-shu-yu-zheng-zhi",
+  "label": "马克斯·韦伯《学术与政治》",
+  "author": "马克斯·韦伯",
+  "title": "学术与政治",
+  "src": "马克斯·韦伯《学术与政治》SY.md"
+ },
+ {
+  "idx": "p072",
+  "dir": "p072-xin-jiao-lun-li-yu-zi-ben",
+  "label": "马克斯·韦伯《新教伦理与资本主义精神》",
+  "author": "马克斯·韦伯",
+  "title": "新教伦理与资本主义精神",
+  "src": "马克斯·韦伯《新教伦理与资本主义精神》Y.md"
+ },
+ {
+  "idx": "p073",
+  "dir": "p073-jing-ji-yu-she-hui",
+  "label": "马克斯·韦伯《经济与社会》",
+  "author": "马克斯·韦伯",
+  "title": "经济与社会",
+  "src": "马克斯·韦伯《经济与社会》LY.md"
+ },
+ {
+  "idx": "p074",
+  "dir": "p074-li-wu",
+  "label": "马塞尔·莫斯《礼物》",
+  "author": "马塞尔·莫斯",
+  "title": "礼物",
+  "src": "马塞尔·莫斯《礼物》.md"
+ },
+ {
+  "idx": "p075",
+  "dir": "p075-wen-hua-wei-wu-zhu-yi",
+  "label": "马文·哈里斯《文化唯物主义》",
+  "author": "马文·哈里斯",
+  "title": "文化唯物主义",
+  "src": "马文·哈里斯《文化唯物主义》LY.md"
+ },
+ {
+  "idx": "p076",
+  "dir": "p076-fu-mei-shi-jie-de-xin-ke-xue",
+  "label": "马歇尔·萨林斯《附魅世界的新科学》",
+  "author": "马歇尔·萨林斯",
+  "title": "附魅世界的新科学",
+  "src": "马歇尔·萨林斯《附魅世界的新科学》Y.md"
+ },
+ {
+  "idx": "p077",
+  "dir": "p077-wen-hua-mo-shi",
+  "label": "鲁思·本尼迪克特《文化模式》",
+  "author": "鲁思·本尼迪克特",
+  "title": "文化模式",
+  "src": "鲁思·本尼迪克特《文化模式》LY.md"
+ },
+ {
+  "idx": "p078",
+  "dir": "p078-ju-yu-dao",
+  "label": "鲁思·本尼迪克特《菊与刀》",
+  "author": "鲁思·本尼迪克特",
+  "title": "菊与刀",
+  "src": "鲁思·本尼迪克特《菊与刀》.md"
+ }
+]
