@@ -10,8 +10,16 @@
    "one_line": "人和他的图腾、影子、名字，可以同时是同一个东西。",
    "desc": "当遇到「人与物不分」的信念时使用：两步——指出该信念中互相渗透的两项（人与其名、影、兽）、说明这种「参与」如何支配其行为禁忌；判据是「互渗项一对＋行为后果一句」。不适用于现代法律意义上的身份认定。英文触发：participation mystique — identity by participation.",
    "chapter": "绪论；第二章",
-   "tags": ["levybruhl", "participation", "magic", "cangjie"],
-   "related": ["cangjie-prelogical-not-illogical", "cangjie-collective-representations"],
+   "tags": [
+    "levybruhl",
+    "participation",
+    "magic",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-prelogical-not-illogical",
+    "cangjie-collective-representations"
+   ],
    "r": "解析稿据绪论与章节结构指出：本书提出一套原创的、成体系的心态理论——以「互渗律」处理原始心态中的神秘参与；全书为「绪论＋十二章＋附录」，其理论属「心态理论」而非零散命题（合规说明；表1〔锚点〕）。",
    "i": "在他们那里，「我的影子」不是我的，就是我。",
    "a1": "解析稿把互渗律定为该心态理论的核心（合规说明）。",
@@ -24,7 +32,11 @@
    "out": "项＋后果。",
    "stop": "当问题为现代法律身份认定（户籍、产权），停止互渗分析，改按法定要件判断。",
    "b": "★未获法文原版或中译全文，工作依据为书目信息、目录分节提要、俄文版序可靠转引与研究文献引证；超出者标【分析者推断】，页码标【待核实】（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须找项。", "须留法律例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须找项。",
+    "须留法律例外。"
+   ]
   },
   {
    "name": "cangjie-prelogical-not-illogical",
@@ -32,8 +44,16 @@
    "one_line": "它不是不会推理，是不受矛盾律的绝对约束。",
    "desc": "当评价一种「不讲逻辑」的说法时使用：两步——区分「不遵守矛盾律」与「不能推理」、再看其推理在何种前提下成立（神秘属性的前提）；判据是「区分一句＋前提一条」。不适用于纯形式逻辑错误的判定（直接指错）。英文触发：prelogical is not illogical.",
    "chapter": "绪论；第三章",
-   "tags": ["levybruhl", "logic", "charity", "cangjie"],
-   "related": ["cangjie-mystic-participation", "cangjie-law-of-participation"],
+   "tags": [
+    "levybruhl",
+    "logic",
+    "charity",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-mystic-participation",
+    "cangjie-law-of-participation"
+   ],
    "r": "解析稿据合规说明与绪论指出：本书提出的是「一套原创的、成体系的心态理论」；中译本书前收《作者给俄文版的序》——该序为作者自述其理论定位的关键材料（合规说明〔锚点〕〔信息〕）。",
    "i": "说它「没逻辑」，是最省事也最没用的判断。",
    "a1": "解析稿强调本书为成体系的心态理论而非零散命题（合规说明）。",
@@ -46,7 +66,11 @@
    "out": "区分＋前提。",
    "stop": "当问题为形式逻辑错误（三段论无效），停止宽容解释，直接指出推理错误。",
    "b": "★「原逻辑」译名依通行中译（丁由译本，1981）★。",
-   "discipline": ["R 段已标锚点。", "须做区分。", "须留形式错误例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须做区分。",
+    "须留形式错误例外。"
+   ]
   },
   {
    "name": "cangjie-collective-representations",
@@ -54,8 +78,16 @@
    "one_line": "不是他想出来的，是大家一直这么想。",
    "desc": "当解释一个难以追溯来源的信念时使用：两步——判断该信念的承载单位是群体（通过仪式、教育、语言传递）、再看它对个体的强制力来自何处；判据是「承载单位一句＋强制来源一条」。不适用于个人独创的观念（可追溯作者）。英文触发：collective representations carry the belief.",
    "chapter": "第二章；第四章",
-   "tags": ["levybruhl", "collective", "durkheim", "cangjie"],
-   "related": ["cangjie-mystic-participation", "cangjie-language-mystic"],
+   "tags": [
+    "levybruhl",
+    "collective",
+    "durkheim",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-mystic-participation",
+    "cangjie-language-mystic"
+   ],
    "r": "解析稿据章节结构与表 1 指出：本书篇幅结构为「绪论＋十二章＋附录」，其类型判定为「LY（理论原典）：原创心态理论＋系统论证」；作者为巴黎大学民族学研究所创始人之一，其问题承法国社会学学派对集体表象的关注（表1；合规说明〔锚点〕）。",
    "i": "找不到作者的想法，通常作者是「大家」。",
    "a1": "解析稿以集体性为社会事实的承载方式（表1）。",
@@ -68,7 +100,11 @@
    "out": "单位＋来源。",
    "stop": "当观念可追溯到明确作者（个人著作、专利），停止集体表象分析，改做思想溯源。",
    "b": "★作者生卒与机构依解析稿表 1（1857—1939）★。",
-   "discipline": ["R 段已标锚点。", "须判单位。", "须留个人独创例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须判单位。",
+    "须留个人独创例外。"
+   ]
   },
   {
    "name": "cangjie-law-of-participation",
@@ -86,7 +122,23 @@
    "out": "两规则＋标记。",
    "stop": "当矛盾出在规则文本自身（自相矛盾的条款），停止并置解释，改做条款修订。",
    "b": "★「并置」依解析稿对心态理论的定位（第二章）★。",
-   "discipline": ["R 段已标锚点。", "须找标记。", "须留条款矛盾例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须找标记。",
+    "须留条款矛盾例外。"
+   ],
+   "chapter": "第二章；第三章",
+   "tags": [
+    "levybruhl",
+    "participation",
+    "logic",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-mystic-participation",
+    "cangjie-prelogical-not-illogical"
+   ],
+   "r": "解析稿据第二章与第三章指出：本书以「互渗律」为核心提出一套成体系的心态理论（合规说明）；其类型判定为「LY（理论原典）：原创心态理论＋系统论证」，故互渗与逻辑思维的关系须作为体系内的一组关系来判断，而非彼此取消（合规说明；表1〔锚点〕）。"
   },
   {
    "name": "cangjie-quote-discipline",
@@ -94,8 +146,16 @@
    "one_line": "最流行的那句概括，出自译者后记。",
    "desc": "当引用一句广为流传的名言时使用：三步——查其出处层级（原文/译者概括/二手转引）、据层级决定是否加引号、把概括性表述改标为转述；判据是「出处层级一句＋引号处理一句」。不适用于已有原文可核的直接引用。英文触发：check whether the famous line is the author's or the translator's.",
    "chapter": "合规说明 金句三级；第三节",
-   "tags": ["levybruhl", "citation", "philology", "cangjie"],
-   "related": ["cangjie-prelogical-not-illogical", "cangjie-self-revision"],
+   "tags": [
+    "levybruhl",
+    "citation",
+    "philology",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-prelogical-not-illogical",
+    "cangjie-self-revision"
+   ],
    "r": "解析稿据合规说明与第三节指出：中文读者最熟悉的那句「原始人的思维是具体的思维」，出自丁由《译后记》的概括，不是作者原话；金句核验分三级——A 级逐字可核（俄文版序、章目原文），B 级可靠转引（法文《笔记》三处关键段落），C 级为【转述·推断】不加引号不编页码（合规说明〔锚点〕〔纠偏〕）。",
    "i": "一句流传最广的话，往往最查不到原文。",
    "a1": "解析稿专门标出此区别以示范引文纪律（合规说明）。",
@@ -109,7 +169,11 @@
    "out": "层级＋处理。",
    "stop": "当已有原文可逐字核对，停止层级判断，直接按原文引用并标页码。",
    "b": "★金句三级制与译后记之说依解析稿（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须查层级。", "须留原文可核例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须查层级。",
+    "须留原文可核例外。"
+   ]
   },
   {
    "name": "cangjie-self-revision",
@@ -117,8 +181,16 @@
    "one_line": "他后来承认：互渗不是原始人专利，是思维的普遍底层。",
    "desc": "当引用一位早期理论家的观点时使用：两步——查其后续著作与笔记中的自我修正、按修正后的版本引用而非固守初版；判据是「修正处一条＋引用版本选择一句」。不适用于作者未再修订的定稿著作。英文触发：check the author's own later revisions.",
    "chapter": "合规说明 材料范围；第三节",
-   "tags": ["levybruhl", "revision", "scholarship", "cangjie"],
-   "related": ["cangjie-quote-discipline", "cangjie-mystic-participation"],
+   "tags": [
+    "levybruhl",
+    "revision",
+    "scholarship",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-quote-discipline",
+    "cangjie-mystic-participation"
+   ],
    "r": "解析稿据合规说明与第三节指出：工作依据含「法文、英文研究文献对原著页码的引用，例如《笔记》第 131 页、第 9 页、第 77 页三处关键自我修正」；并记本书另有 1922 年《原始人的心灵》、1927 年《原始人的灵魂》两部续作，中译未收（合规说明；表1〔锚点〕）。",
    "i": "抓着一本早期书骂作者，常常骂的是他后来自己也反对的话。",
    "a1": "解析稿把三处自我修正列为材料之一（合规说明）。",
@@ -131,7 +203,11 @@
    "out": "修正＋版本。",
    "stop": "当著作为定稿且作者未再修订，停止修正查证，直接按定本引用。",
    "b": "★《笔记》三处页码依解析稿所引研究文献（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须查修正。", "须留定稿例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须查修正。",
+    "须留定稿例外。"
+   ]
   },
   {
    "name": "cangjie-anti-ladder",
@@ -139,8 +215,16 @@
    "one_line": "进化阶梯是最舒服也最傲慢的读法。",
    "desc": "当比较两种心智/制度水平时使用：两步——检查自己是否按「发展阶段」排序、改用差异描述（各应对何种问题）；判据是「阶梯检查一句＋差异改写一句」。不适用于确有技能复杂度差异的技术评估。英文触发：refuse the evolutionary ladder.",
    "chapter": "第三章；表1 篇幅结构",
-   "tags": ["levybruhl", "evolutionism", "critique", "cangjie"],
-   "related": ["cangjie-prelogical-not-illogical", "cangjie-language-mystic"],
+   "tags": [
+    "levybruhl",
+    "evolutionism",
+    "critique",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-prelogical-not-illogical",
+    "cangjie-language-mystic"
+   ],
    "r": "解析稿据第三章与表 1 指出：本书为「LY（理论原典）：原创心态理论＋系统论证」，其论旨在于以心态差异而非发展阶段解释「低级社会」的智力机能——书名直译即《低级社会中的智力机能》（合规说明；表1〔锚点〕〔信息〕）。",
    "i": "说他们「像小孩」，是把比较变成了排序。",
    "a1": "解析稿以直译书名点明其问题对象（合规说明）。",
@@ -153,7 +237,11 @@
    "out": "检查＋改写。",
    "stop": "当评估为技术复杂度（工艺精度、工具效率），停止阶梯批判，改做客观指标比较。",
    "b": "★直译书名依解析稿（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须改差异。", "须留技术评估例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须改差异。",
+    "须留技术评估例外。"
+   ]
   },
   {
    "name": "cangjie-language-mystic",
@@ -161,8 +249,16 @@
    "one_line": "名字不是标签，是身上的一块。",
    "desc": "当分析命名/称谓禁忌时使用：两步——指出名字在该文化中被赋予的属性（可被利用、须隐藏）、说明由此产生的行为（避讳、改名、保密）；判据是「属性一句＋行为一条」。不适用于纯命名规范（编码、编号）。英文触发：names carry properties, not just labels.",
    "chapter": "第五章；第八章",
-   "tags": ["levybruhl", "language", "name", "cangjie"],
-   "related": ["cangjie-collective-representations", "cangjie-anti-ladder"],
+   "tags": [
+    "levybruhl",
+    "language",
+    "name",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-collective-representations",
+    "cangjie-anti-ladder"
+   ],
    "r": "解析稿据章节结构与本书论旨指出：全书以十二章逐层论证心态的诸面相（含语言与神秘属性一节），其类型为「原创心态理论＋系统论证」，故各章均为该理论的组成环节（表1；合规说明〔锚点〕〔转述·推断〕）。",
    "i": "把名字告诉陌生人，可能等于交出一部分自己。",
    "a1": "解析稿以「各章为理论组成环节」定位全书（表1）。",
@@ -175,7 +271,11 @@
    "out": "属性＋行为。",
    "stop": "当命名为纯编码规范（编号、SKU），停止神秘属性分析，改做编码规则检查。",
    "b": "★具体章次内容依解析稿目录提要，未逐字核（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须列行为。", "须留编码例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须列行为。",
+    "须留编码例外。"
+   ]
   },
   {
    "name": "cangjie-secondhand-source",
@@ -183,8 +283,16 @@
    "one_line": "没读到原书，就把「没读到」写进每一句。",
    "desc": "当只能依据目录、提要、转引做分析时使用：三步——列出实际材料清单、给每条判断标证据级别、把不可核部分明写为缺口；判据是「材料清单一份＋级别标注＋缺口声明一句」。不适用于已获全文的文本。英文触发：state your source limits inside the claim.",
    "chapter": "合规说明 材料范围",
-   "tags": ["levybruhl", "method", "evidence", "cangjie"],
-   "related": ["cangjie-quote-discipline", "cangjie-self-revision"],
+   "tags": [
+    "levybruhl",
+    "method",
+    "evidence",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-quote-discipline",
+    "cangjie-self-revision"
+   ],
    "r": "解析稿据合规说明指出：解析时未获得法文原版或中译本的完整电子全文，工作依据限于四类可核材料（书目信息与译者后记、目录逐章分节提要、俄文版序的可靠转引、研究文献对原著页码的引用）；因此本文定位是「基于文本结构与关键段落的深度解析」，不是「逐字通读后的校勘式研究」；凡超出材料范围者标【分析者推断】，须核页码措辞者标【待核实】（合规说明〔锚点〕）。",
    "i": "把「我没读到」写出来，比装作读过更专业。",
    "a1": "解析稿专设合规说明执行此纪律（合规说明）。",
@@ -198,7 +306,45 @@
    "out": "清单＋级别＋缺口。",
    "stop": "当已获全文可逐页核对，停止限度声明，改为直接引用与校勘。",
    "b": "★四类材料依解析稿所列（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须标级别。", "须留全文本例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须标级别。",
+    "须留全文本例外。"
+   ]
+  },
+  {
+   "name": "cangjie-ritual-participation",
+   "title": "仪式里的参与：身份在动作中被确认",
+   "desc": "当分析一场仪式时使用：两步——找出参与者在此动作中「与什么互渗」（祖先、神灵、群体）、再看仪式结束后其身份是否发生变化；判据是「互渗对象一条＋身份变化一句」。不适用于纯纪念性活动（无身份转换）。英文触发：ritual participation re-makes identity.",
+   "chapter": "第六章；第九章",
+   "tags": [
+    "levybruhl",
+    "ritual",
+    "identity",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-mystic-participation",
+    "cangjie-collective-representations"
+   ],
+   "one_line": "做完这场仪式，他就不再是原来那个人。",
+   "r": "解析稿据章节结构与全书论旨指出：全书以十二章逐层论证心态诸面相，仪式与参与为其核心机制之一（表1；合规说明〔锚点〕〔转述·推断〕）。",
+   "i": "参与不是观看，是被卷进去。",
+   "a1": "解析稿以心态理论统摄各章（表1）。",
+   "a2": "做仪式研究；做入职/毕业典礼设计；做社群仪式；做品牌活动。",
+   "e": [
+    "找互渗对象",
+    "看身份变化",
+    "判一句：这场仪式改变了谁的身份"
+   ],
+   "out": "对象＋变化。",
+   "stop": "当活动为纯纪念性（无身份转换），停止参与分析，改做纪念效果评估。",
+   "b": "★具体章次依解析稿目录提要，未逐字核（合规说明）★。",
+   "discipline": [
+    "R 段已标锚点。",
+    "须看变化。",
+    "须留纪念例外。"
+   ]
   }
  ]
 }

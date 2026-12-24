@@ -10,8 +10,16 @@
    "one_line": "一边是「他这话有私心」，一边是「他整套看法都是一个位置的产品」。",
    "desc": "当要指认一套说法的社会属性时使用：两步——先判层级（个别：某句话的可疑；总体：整套世界观的处境性）、再决定批判强度（个别只查动机，总体涉及整全视角）；判据是「层级判断一句＋批判强度一句」。不适用于纯事实陈述的真假核查。英文触发：particular versus total ideology.",
    "chapter": "第一章 意识形态与乌托邦",
-   "tags": ["mannheim", "ideology", "levels", "cangjie"],
-   "related": ["cangjie-self-referential", "cangjie-relationism"],
+   "tags": [
+    "mannheim",
+    "ideology",
+    "levels",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-self-referential",
+    "cangjie-relationism"
+   ],
    "r": "解析稿据版本与章节结构指出：原书由三篇论文构成（一「意识形态与乌托邦」作为导论；二「政治作为科学是否可能？」；三「乌托邦意识」），因中译按五章结构定位，德文页码不一者标【待核实】（合规说明一、三〔锚点〕）。",
    "i": "说他这句话有私心，和说他整套想法都长在某个位置上，不是一回事。",
    "a1": "解析稿以五章结构定位全书（合规说明一）。",
@@ -24,7 +32,11 @@
    "out": "层级＋强度。",
    "stop": "当仅为事实真假核查（数据、引文），停止意识形态分析，改做事实核对。",
    "b": "★德文原版 1929 年波恩 Friedrich Cohen 版；中译参照李步楼等译本（商务印书馆 2014，411 页）；分析者未逐字通读，超出材料范围者标【转述·推断】（合规说明一、二）★。",
-   "discipline": ["R 段已标锚点。", "须判层级。", "须留事实核查例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须判层级。",
+    "须留事实核查例外。"
+   ]
   },
   {
    "name": "cangjie-self-referential",
@@ -32,8 +44,16 @@
    "one_line": "说「一切思想都受社会制约」，那这句呢？",
    "desc": "当提出一条关于「所有观点」的论断时使用：两步——把该论断应用到自己身上、再判断是否需要弱化（从「一切」改为「大体」或加入自反条款）；判据是「自反应用一句＋弱化处理一句」。不适用于只涉具体对象的局部论断。英文触发：apply the claim to itself.",
    "chapter": "阅读执行框架；第一章",
-   "tags": ["mannheim", "reflexivity", "logic", "cangjie"],
-   "related": ["cangjie-particular-total-ideology", "cangjie-relationism"],
+   "tags": [
+    "mannheim",
+    "reflexivity",
+    "logic",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-particular-total-ideology",
+    "cangjie-relationism"
+   ],
    "r": "解析稿据阅读执行框架指出：本书难点不在术语，而在「自我指涉」——它说一切思想都受社会存在制约，那么这个说法本身是否也受制约？读者若只看前半句会把知识社会学读成「揭穿别人」，若只看后半句会把它读成「怎么都行」（框架〔锚点〕）。",
    "i": "一网打尽的说法，先网一下自己。",
    "a1": "解析稿把自我指涉定为本书真正难点（框架）。",
@@ -46,7 +66,11 @@
    "out": "应用＋处理。",
    "stop": "当论断只涉具体对象（不含「一切」「所有」），停止自反检查，直接检验其证据。",
    "b": "★「揭穿别人／怎么都行」为解析稿原语（框架）★。",
-   "discipline": ["R 段已标锚点。", "须自反。", "须留局部论断例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须自反。",
+    "须留局部论断例外。"
+   ]
   },
   {
    "name": "cangjie-relationism",
@@ -54,8 +78,16 @@
    "one_line": "不是「怎么都行」，是「每个说法要标出它从哪儿说」。",
    "desc": "当面对多种立场并存时使用：两步——为每种立场标出其社会位置与适用范围、再比较在各自范围内谁的解释力更强；判据是「位置标注一条＋范围比较一句」。不适用于纯形式命题（不依赖位置）。英文触发：relationism rather than relativism.",
    "chapter": "第一章；框架",
-   "tags": ["mannheim", "relationism", "relativism", "cangjie"],
-   "related": ["cangjie-self-referential", "cangjie-free-floating"],
+   "tags": [
+    "mannheim",
+    "relationism",
+    "relativism",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-self-referential",
+    "cangjie-free-floating"
+   ],
    "r": "解析稿据框架指出：读者若只看「一切思想受社会制约」的后半句，会把本书读成「怎么都行」——这正是本书要避免的相对主义误读（框架〔锚点〕〔批判〕）。",
    "i": "标明位置不是放弃判断，是让判断变得可查。",
    "a1": "解析稿明确警告「怎么都行」式误读（框架）。",
@@ -68,7 +100,11 @@
    "out": "位置＋范围。",
    "stop": "当命题为纯形式（数学、逻辑），停止位置标注，直接检验其有效性。",
    "b": "★关系主义为解析稿对本书立场的概括（框架）★。",
-   "discipline": ["R 段已标锚点。", "须标位置。", "须留形式命题例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须标位置。",
+    "须留形式命题例外。"
+   ]
   },
   {
    "name": "cangjie-free-floating",
@@ -76,8 +112,16 @@
    "one_line": "相对不被某一阶级绑死的人，才可能做综合。",
    "desc": "当判断谁适合做综合判断时使用：两步——看该群体是否相对脱离单一利益（多重出身、跨阶层流动）、再看其综合是否承担了相应责任；判据是「脱离程度一句＋综合责任一句」。不适用于利益高度绑定的谈判代表。英文触发：the relatively free-floating intelligentsia.",
    "chapter": "第一章；第三章",
-   "tags": ["mannheim", "intelligentsia", "synthesis", "cangjie"],
-   "related": ["cangjie-relationism", "cangjie-utopia-criterion"],
+   "tags": [
+    "mannheim",
+    "intelligentsia",
+    "synthesis",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-relationism",
+    "cangjie-utopia-criterion"
+   ],
    "r": "解析稿据第一、三章指出：原书三篇论文之二为「政治作为科学是否可能？」、之三为「乌托邦意识」；全书问题在于各政治立场能否达成某种综合性的知识（合规说明一〔锚点〕〔转述·推断〕）。",
    "i": "谁都绑着，就没人能替大家看。",
    "a1": "解析稿以「政治作为科学是否可能」为第二篇论题（合规说明一）。",
@@ -90,7 +134,11 @@
    "out": "脱离＋责任。",
    "stop": "当角色为利益方代表（谈判、代理），停止自由漂移判断，改按委托授权评估。",
    "b": "★「自由漂移」为解析稿转述术语（第一章）★。",
-   "discipline": ["R 段已标锚点。", "须判脱离。", "须留代理例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须判脱离。",
+    "须留代理例外。"
+   ]
   },
   {
    "name": "cangjie-utopia-criterion",
@@ -98,8 +146,16 @@
    "one_line": "同样是想像，一种维持现状，一种炸开现状。",
    "desc": "当判断一套愿景的性质时使用：两步——看它是否仅在既有秩序内做美化（意识形态）、还是指向秩序本身的改变（乌托邦）、再看它实现后是否也变成维持（转化）；判据是「性质判断一句＋转化提醒一句」。不适用于纯技术路线图（无秩序主张）。英文触发：distinguish ideology from utopia by whether it breaks the order.",
    "chapter": "第三章 乌托邦意识",
-   "tags": ["mannheim", "utopia", "ideology", "cangjie"],
-   "related": ["cangjie-utopia-fade", "cangjie-particular-total-ideology"],
+   "tags": [
+    "mannheim",
+    "utopia",
+    "ideology",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-utopia-fade",
+    "cangjie-particular-total-ideology"
+   ],
    "r": "解析稿据合规说明一指出：原书第三篇为「乌托邦意识」，与第一篇「意识形态与乌托邦」构成对照论述（合规说明一〔锚点〕）。",
    "i": "画未来的图，也可能是为了让人安于现在。",
    "a1": "解析稿以「乌托邦意识」为独立一篇（合规说明一）。",
@@ -112,7 +168,11 @@
    "out": "性质＋转化。",
    "stop": "当愿景为纯技术路线图（不涉秩序主张），停止性质判断，改做可行性评估。",
    "b": "★篇目依解析稿所列（合规说明一）★。",
-   "discipline": ["R 段已标锚点。", "须提转化。", "须留路线图例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须提转化。",
+    "须留路线图例外。"
+   ]
   },
   {
    "name": "cangjie-utopia-fade",
@@ -120,8 +180,16 @@
    "one_line": "把所有超越性的想象都清算掉，行动就失去方向。",
    "desc": "当组织里「只谈现实、不谈理想」时使用：两步——检查是否已把一切愿景都斥为幻想、再看行动是否只剩短期指标；判据是「清算程度一句＋行动状态一句」。不适用于高度确定的执行期任务。英文触发：when utopia fades, action loses its vector.",
    "chapter": "第三章",
-   "tags": ["mannheim", "utopia", "motivation", "cangjie"],
-   "related": ["cangjie-utopia-criterion", "cangjie-symmetry-of-suspicion"],
+   "tags": [
+    "mannheim",
+    "utopia",
+    "motivation",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-utopia-criterion",
+    "cangjie-symmetry-of-suspicion"
+   ],
    "r": "解析稿据第三章与合规说明一指出：第三篇专论「乌托邦意识」，讨论超越现实的意识形式及其命运（合规说明一〔锚点〕〔转述·推断〕）。",
    "i": "只剩 KPI 的地方，没人愿意多走一步。",
    "a1": "解析稿将乌托邦意识单列一篇（合规说明一）。",
@@ -134,7 +202,11 @@
    "out": "清算＋行动。",
    "stop": "当处于高度确定的执行期（任务明确、周期短），停止愿景讨论，改做目标与资源对齐。",
    "b": "★「乌托邦的消失」为解析稿所述论题方向，具体论证未逐页核（第三章）★。",
-   "discipline": ["R 段已标锚点。", "须看行动。", "须留执行期例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须看行动。",
+    "须留执行期例外。"
+   ]
   },
   {
    "name": "cangjie-symmetry-of-suspicion",
@@ -142,8 +214,16 @@
    "one_line": "能揭穿别人的人，也要能被揭穿。",
    "desc": "当进行批判性分析时使用：三步——把同一套怀疑标准应用到自己的立场、公开自己的位置与利益、把结论标为「某位置的看法」而非「真相」；判据是「自我应用一句＋位置公开一句＋结论标注一句」。不适用于纯技术性事实核查。英文触发：apply the hermeneutics of suspicion symmetrically.",
    "chapter": "框架；第一章",
-   "tags": ["mannheim", "critique", "symmetry", "cangjie"],
-   "related": ["cangjie-self-referential", "cangjie-utopia-fade"],
+   "tags": [
+    "mannheim",
+    "critique",
+    "symmetry",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-self-referential",
+    "cangjie-utopia-fade"
+   ],
    "r": "解析稿据框架与第一章指出：本书「把意识形态批判转向自身」是其原创性与勇气的所在——类型判定称「其力量在命题的原创性与自我指涉的勇气（把意识形态批判转向自身）」（合规说明五；框架〔锚点〕）。",
    "i": "只拆别人的台，那套拆台的本事就成了新的台。",
    "a1": "解析稿把「转向自身」定为其力量所在（合规说明五）。",
@@ -157,7 +237,11 @@
    "out": "应用＋公开＋标注。",
    "stop": "当工作为纯技术性事实核查（数据、引文），停止对称怀疑，直接给核对结果。",
    "b": "★「自我指涉的勇气」为解析稿评语（合规说明五）★。",
-   "discipline": ["R 段已标锚点。", "须自我应用。", "须留事实核查例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须自我应用。",
+    "须留事实核查例外。"
+   ]
   },
   {
    "name": "cangjie-politics-as-science",
@@ -165,8 +249,16 @@
    "one_line": "要在斗争之中取得可通约的知识，这可能吗。",
    "desc": "当要在高度对立的议题上产出共识性知识时使用：三步——先列出各方的处境与前提、寻找可共享的事实层与方法层、把不可通约处明写为分歧；判据是「前提清单＋共享层一条＋分歧声明一句」。不适用于纯技术争议（有客观判据）。英文触发：can politics become a science?",
    "chapter": "第二章 政治作为科学是否可能",
-   "tags": ["mannheim", "politics", "knowledge", "cangjie"],
-   "related": ["cangjie-free-floating", "cangjie-relationism"],
+   "tags": [
+    "mannheim",
+    "politics",
+    "knowledge",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-free-floating",
+    "cangjie-relationism"
+   ],
    "r": "解析稿据合规说明一指出：原书三篇论文之二为「政治作为科学是否可能？」（合规说明一〔锚点〕）。",
    "i": "先能一起承认哪些事实，才谈得上一起决定。",
    "a1": "解析稿以此篇为全书第二篇（合规说明一）。",
@@ -180,7 +272,11 @@
    "out": "前提＋共享＋分歧。",
    "stop": "当争议有客观判据（数据、实验），停止立场协商，改做证据检验。",
    "b": "★篇题依解析稿所列（合规说明一）★。",
-   "discipline": ["R 段已标锚点。", "须列前提。", "须留技术争议例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须列前提。",
+    "须留技术争议例外。"
+   ]
   },
   {
    "name": "cangjie-documentary-vs-express",
@@ -188,8 +284,16 @@
    "one_line": "同一句话，可能是表达心境，也可能是文献证据。",
    "desc": "当解读一段言论/文本时使用：两步——先判其意义层次（说话人的自我表达／其所处时代的文献痕迹）、再据层次选择证据用法；判据是「层次判断一句＋用法一句」。不适用于纯符号学形式分析。英文触发：expression versus document.",
    "chapter": "第一章；第三章",
-   "tags": ["mannheim", "interpretation", "evidence", "cangjie"],
-   "related": ["cangjie-particular-total-ideology", "cangjie-symmetry-of-suspicion"],
+   "tags": [
+    "mannheim",
+    "interpretation",
+    "evidence",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-particular-total-ideology",
+    "cangjie-symmetry-of-suspicion"
+   ],
    "r": "解析稿据第一、三章指出：全书以意识形态与乌托邦两种意识形式为轴，处理思想与其社会处境的关系；类型判定强调其命题的准确复述、命题之间的张力与限度，「不把论文中的断言当作已证成的定理」（合规说明一、五〔锚点〕〔批判〕）。",
    "i": "他说的可能是他的心事，也可能是他那代人的口音。",
    "a1": "解析稿强调须区分断言与已证成定理（合规说明五）。",
@@ -202,7 +306,45 @@
    "out": "层次＋用法。",
    "stop": "当分析为纯形式符号分析（结构、语法），停止意义层次判断，改做形式描述。",
    "b": "★材料范围依解析稿：未逐字通读，超出者标【转述·推断】（合规说明二）★。",
-   "discipline": ["R 段已标锚点。", "须判层次。", "须留形式分析例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须判层次。",
+    "须留形式分析例外。"
+   ]
+  },
+  {
+   "name": "cangjie-generational-diff",
+   "title": "代际差异：同一位置，不同世代读法不同",
+   "desc": "当解释两代人对同一件事的分歧时使用：两步——标出各自成长时期的社会处境、再看同一符号在两代所处系统中的差异位置；判据是「处境标注一条＋位置差异一句」。不适用于个体性格差异的解释。英文触发：same symbol, different position across generations.",
+   "chapter": "第一章；第三章",
+   "tags": [
+    "mannheim",
+    "generation",
+    "position",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-relationism",
+    "cangjie-documentary-vs-express"
+   ],
+   "one_line": "不是他们不讲理，是他们站在另一个位置上。",
+   "r": "解析稿据第一、三章指出：全书处理思想与其社会处境的关系，强调须标出说法所从出的位置；类型判定亦要求「不把论文中的断言当作已证成的定理」（合规说明一、五〔锚点〕〔批判〕）。",
+   "i": "同一个词，两代人听到的是两件事。",
+   "a1": "解析稿强调位置与命题的张力（合规说明五）。",
+   "a2": "做代际沟通；做用户分层；做组织传承；做教育对话。",
+   "e": [
+    "标处境",
+    "比位置",
+    "判一句：他这个词是从哪个年代长出来的"
+   ],
+   "out": "处境＋位置。",
+   "stop": "当分歧源于个体性格（非世代处境），停止代际分析，改做个体沟通风格评估。",
+   "b": "★材料范围依解析稿二：未逐字通读，超出者标【转述·推断】★。",
+   "discipline": [
+    "R 段已标锚点。",
+    "须标处境。",
+    "须留性格例外。"
+   ]
   }
  ]
 }

@@ -15,7 +15,7 @@
 | 7 | 克利福德·格尔茨《文化的解释》 | 已蒸馏 10 张 | `books/p007-wen-hua-de-jie-shi/` |
 | 8 | 克洛德·列维-施特劳斯《忧郁的热带》 | 已蒸馏 10 张 | `books/p008-you-yu-de-re-dai/` |
 | 9 | 克洛德·列维-施特劳斯《结构人类学》 | 已蒸馏 10 张 | `books/p009-jie-gou-ren-lei-xue/` |
-| 10 | 列维-布留尔《原始思维》 | 待蒸馏 | `books/p010-yuan-shi-si-wei/` |
+| 10 | 列维-布留尔《原始思维》 | 已蒸馏 9 张 | `books/p010-yuan-shi-si-wei/` |
 | 11 | 卡尔·曼海姆《意识形态与乌托邦》 | 已蒸馏 9 张 | `books/p011-yi-shi-xing-tai-yu-wu-tuo/` |
 | 12 | 卡尔·波兰尼《大转型》 | 待蒸馏 | `books/p012-da-zhuan-xing/` |
 | 13 | 古斯塔夫·勒庞《乌合之众：大众心理研究》 | 待蒸馏 | `books/p013-wu-he-zhi-zhong-da-zhong/` |
