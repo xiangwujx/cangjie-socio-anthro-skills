@@ -62,7 +62,7 @@
 | 54 | 罗伯特·K.默顿《科学社会学》 | 待蒸馏 | `books/p054-ke-xue-she-hui-xue/` |
 | 55 | 翟学伟《人伦、耻感与关系向度》 | 待蒸馏 | `books/p055-ren-lun-chi-gan-yu-guan-xi/` |
 | 56 | 翟学伟《关系、权力与“报”的运作》 | 待蒸馏 | `books/p056-guan-xi-quan-li-yu-bao-de/` |
-| 57 | 詹姆斯·乔治·弗雷泽《金枝》 | 待蒸馏 | `books/p057-jin-zhi/` |
+| 57 | 詹姆斯·乔治·弗雷泽《金枝》 | 已蒸馏 9 张 | `books/p057-jin-zhi/` |
 | 58 | 让-弗朗索瓦·利奥塔《后现代状况》 | 待蒸馏 | `books/p058-hou-xian-dai-zhuang-kuang/` |
 | 59 | 让·埃蒂安、亨利·孟德拉斯《多维视域下的社会学手册》 | 待蒸馏 | `books/p059-duo-wei-shi-yu-xia-de-she/` |
 | 60 | 让·鲍德里亚《拟像与仿真》 | 待蒸馏 | `books/p060-ni-xiang-yu-fang-zhen/` |
