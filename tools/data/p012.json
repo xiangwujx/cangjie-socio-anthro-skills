@@ -10,8 +10,16 @@
    "one_line": "先问这门生意嵌在什么关系里，再谈它的价格。",
    "desc": "当分析一种经济活动时使用：两步——找出它嵌于哪些社会关系（亲属、地缘、互惠、义务）、再看这些关系如何限定其交易方式与价格；判据是「嵌于何处一句＋限定方式一条」。不适用于高度匿名化的纯撮合交易（其关系稀薄）。英文触发：the economy is embedded in social relations.",
    "chapter": "第4章",
-   "tags": ["polanyi", "embeddedness", "economy", "cangjie"],
-   "related": ["cangjie-fictitious-commodities", "cangjie-double-movement"],
+   "tags": [
+    "polanyi",
+    "embeddedness",
+    "economy",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-fictitious-commodities",
+    "cangjie-double-movement"
+   ],
    "r": "解析稿据核心立论 ③指出：经济在历史上一直嵌入社会关系之中——市场社会的独特性在于试图把经济从社会中脱嵌出来（第4章〔锚点〕）。",
    "i": "把生意从人情里拔出来，它就不再是原来那门生意。",
    "a1": "解析稿把「嵌入性」列为初学者最受用的分析透镜之一（层级价值）。",
@@ -24,7 +32,11 @@
    "out": "嵌处＋限定。",
    "stop": "当交易为高度匿名撮合（无稳定社会关系），停止嵌入分析，改做价格与撮合机制分析。",
    "b": "★未获原文纸本，以通行版本为参照；锚点精度至篇/章，无法定位者标【推断】（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须找关系。", "须留匿名例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须找关系。",
+    "须留匿名例外。"
+   ]
   },
   {
    "name": "cangjie-fictitious-commodities",
@@ -32,8 +44,16 @@
    "one_line": "它们不是为卖而生，却被打扮成商品卖。",
    "desc": "当评估一项市场化改革时使用：三步——识别被商品化的对象是否本非为出售而生（人、自然、购买力）、指出商品化带来的社会与自然代价、再判断是否需要配套保护；判据是「对象判断一句＋代价一条＋配套需求一句」。不适用于真正的可再生产商品（如工业品）。英文触发：labour, land and money are fictitious commodities.",
    "chapter": "第6章",
-   "tags": ["polanyi", "commodification", "critique", "cangjie"],
-   "related": ["cangjie-embeddedness", "cangjie-double-movement"],
+   "tags": [
+    "polanyi",
+    "commodification",
+    "critique",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-embeddedness",
+    "cangjie-double-movement"
+   ],
    "r": "解析稿据核心立论 ②指出：自发调节的市场是乌托邦——它要求把劳动力、土地与货币变成商品，而这三种「虚构商品」并非为出售而生，其商品化必然摧毁社会与自然（第6章〔锚点〕）。",
    "i": "把土地当货卖，卖掉的其实是后来人的活路。",
    "a1": "解析稿把「虚构商品」列为两副终身透镜之一（层级价值）。",
@@ -47,7 +67,11 @@
    "out": "判断＋代价＋配套。",
    "stop": "当对象为真正可再生产的商品（工业品、服务），停止虚构商品分析，改做供需与竞争分析。",
    "b": "★三虚构商品之说依解析稿（第6章）★。",
-   "discipline": ["R 段已标锚点。", "须列代价。", "须留真商品例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须列代价。",
+    "须留真商品例外。"
+   ]
   },
   {
    "name": "cangjie-double-movement",
@@ -55,8 +79,16 @@
    "one_line": "市场每推一步，社会就长出一点防线。",
    "desc": "当解释「为什么市场化总伴随监管/保护反弹」时使用：两步——指认市场扩张的动作、再指认同期出现的保护反应（立法、互助、舆论），说明二者同步而非先后；判据是「扩张动作一条＋保护反应一条＋同步性一句」。不适用于纯技术性市场改良（无社会反弹）。英文触发：the double movement of market expansion and social protection.",
    "chapter": "第13章附近〔篇次标推断〕",
-   "tags": ["polanyi", "double-movement", "regulation", "cangjie"],
-   "related": ["cangjie-fictitious-commodities", "cangjie-designed-laissez-faire"],
+   "tags": [
+    "polanyi",
+    "double-movement",
+    "regulation",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-fictitious-commodities",
+    "cangjie-designed-laissez-faire"
+   ],
    "r": "解析稿据核心立论 ④指出：双向运动——市场扩张与社会自我保护是同一过程的两面，保护运动不是错误而是社会存在的条件（第13章附近，篇次标【推断】〔锚点〕）。",
    "i": "保护主义不是市场的意外，是它自己的回声。",
    "a1": "解析稿把双向运动列为核心框架之一（层级价值）。",
@@ -70,7 +102,11 @@
    "out": "扩张＋保护＋同步。",
    "stop": "当改良为纯技术性调整（流程优化、标准更新），停止双向运动分析，改做效率评估。",
    "b": "★篇次为【推断】，须以纸本核（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须说同步。", "须留技术改良例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须说同步。",
+    "须留技术改良例外。"
+   ]
   },
   {
    "name": "cangjie-designed-laissez-faire",
@@ -78,8 +114,16 @@
    "one_line": "「别管」从来不是自然状态，是一场有组织的工程。",
    "desc": "当听到「让市场自己运行」时使用：两步——追问这套「不管」由谁推动、靠哪些立法与机构落地、谁从中受益；判据是「推动者一条＋落地手段一条＋受益方一句」。不适用于确无制度介入的自发交换（如邻里互借）。英文触发：laissez-faire was planned.",
    "chapter": "核心立论 ⑥〔篇次标推断〕",
-   "tags": ["polanyi", "laissez-faire", "state", "cangjie"],
-   "related": ["cangjie-double-movement", "cangjie-four-pillars"],
+   "tags": [
+    "polanyi",
+    "laissez-faire",
+    "state",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-double-movement",
+    "cangjie-four-pillars"
+   ],
    "r": "解析稿据核心立论 ⑥指出：自由放任是被设计的，计划不是——经济自由主义是一场有组织的政治工程（篇次标【推断】〔锚点〕）。",
    "i": "「政府别插手」这句话，本身就要政府出手才能实现。",
    "a1": "解析稿把此列为核心立论之一（⑥）。",
@@ -93,7 +137,11 @@
    "out": "推动＋手段＋受益。",
    "stop": "当交换确为无制度介入的自发行为（邻里互借），停止工程分析，改做互惠描述。",
    "b": "★篇次标【推断】（合规说明）★。",
-   "discipline": ["R 段已标锚点。", "须找推动。", "须留自发例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须找推动。",
+    "须留自发例外。"
+   ]
   },
   {
    "name": "cangjie-four-pillars",
@@ -101,8 +149,16 @@
    "one_line": "势力均衡、金本位、自发市场、自由国家。",
    "desc": "当分析一个国际秩序的稳定性时使用：两步——列出其制度支柱（安全、货币、市场、政体）、再看支柱之间的相互依赖（一根断则全倒）；判据是「四支柱各一句＋依赖关系一句」。不适用于单一国内政策分析。英文触发：the four institutional pillars of nineteenth-century civilisation.",
    "chapter": "第1章",
-   "tags": ["polanyi", "institutions", "order", "cangjie"],
-   "related": ["cangjie-designed-laissez-faire", "cangjie-double-movement"],
+   "tags": [
+    "polanyi",
+    "institutions",
+    "order",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-designed-laissez-faire",
+    "cangjie-double-movement"
+   ],
    "r": "解析稿据核心立论 ①指出：19 世纪文明建立在四大制度上——势力均衡体系、国际金本位、自发调节的市场、自由国家（第1章〔锚点〕）。",
    "i": "一个秩序塌的时候，四根柱子往往是一起断的。",
    "a1": "解析稿以此四支柱开篇（核心立论 ①）。",
@@ -115,7 +171,11 @@
    "out": "四柱＋依赖。",
    "stop": "当分析限于单一国内政策（不涉国际秩序），停止四支柱框架，改做政策工具评估。",
    "b": "★四支柱依解析稿所列（第1章）★。",
-   "discipline": ["R 段已标锚点。", "须述依赖。", "须留国内例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须述依赖。",
+    "须留国内例外。"
+   ]
   },
   {
    "name": "cangjie-speenhamland-lesson",
@@ -123,8 +183,16 @@
    "one_line": "用补贴挡住商品化，结果制造了另一种崩坏。",
    "desc": "当设计一项社会保护时使用：三步——说明保护要挡的是什么、指出保护若以普遍补贴方式实施可能产生的反向激励、再设计替代方案（有条件的、结构性的）；判据是「所挡对象一句＋反激励一条＋替代方案一句」。不适用于无激励扭曲的纯转移支付设计（须个案判断）。英文触发：the Speenhamland lesson — protection can backfire.",
    "chapter": "第7—9章",
-   "tags": ["polanyi", "speenhamland", "welfare", "cangjie"],
-   "related": ["cangjie-double-movement", "cangjie-fictitious-commodities"],
+   "tags": [
+    "polanyi",
+    "speenhamland",
+    "welfare",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-double-movement",
+    "cangjie-fictitious-commodities"
+   ],
    "r": "解析稿据核心立论 ⑤指出：斯品汉姆兰（1795—1834）是核心历史教训——以津贴阻止劳动力商品化反而制造道德危机，1834 年新济贫法以残酷完成商品化，催生宪章运动与欧文主义（第7—9章〔锚点〕）。",
    "i": "好意兜底，兜住的是人，兜坏的是算盘。",
    "a1": "解析稿称此为本书核心历史教训（⑤）。",
@@ -138,7 +206,11 @@
    "out": "所挡＋反激励＋替代。",
    "stop": "当转移支付无激励扭曲（如一次性救灾），停止反激励分析，直接评估覆盖与及时性。",
    "b": "★1795—1834 年份依解析稿（⑤）★。",
-   "discipline": ["R 段已标锚点。", "须指反激励。", "须留无扭曲例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须指反激励。",
+    "须留无扭曲例外。"
+   ]
   },
   {
    "name": "cangjie-fascism-as-outcome",
@@ -146,8 +218,16 @@
    "one_line": "两边都动不了时，有人拿自由换「团结」。",
    "desc": "当解释一种反自由的政治动员时使用：三步——指出市场派与保护派的僵局、说明该动员如何以放弃市场自由与社会自由换取秩序感、再看它解决了谁的焦虑；判据是「僵局描述一句＋交换内容一条＋受益焦虑一句」。不适用于纯意识形态宣传分析。英文触发：fascism as the outcome of a deadlocked double movement.",
    "chapter": "第三篇",
-   "tags": ["polanyi", "fascism", "crisis", "cangjie"],
-   "related": ["cangjie-double-movement", "cangjie-freedom-in-complex-society"],
+   "tags": [
+    "polanyi",
+    "fascism",
+    "crisis",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-double-movement",
+    "cangjie-freedom-in-complex-society"
+   ],
    "r": "解析稿据核心立论 ⑦指出：法西斯主义是市场社会失败的产物——当双向运动陷入僵局，它以放弃市场自由与社会自由换取「团结」（第三篇〔锚点〕）。",
    "i": "僵局里最容易卖掉的，是自由。",
    "a1": "解析稿称此为波兰尼式法西斯起源论（层级价值）。",
@@ -161,7 +241,11 @@
    "out": "僵局＋交换＋焦虑。",
    "stop": "当分析对象为纯宣传文本（不涉制度僵局），停止起源分析，改做话语分析。",
    "b": "★「终极解毒剂」为解析稿转述用语（总纲）★。",
-   "discipline": ["R 段已标锚点。", "须述交换。", "须留宣传例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须述交换。",
+    "须留宣传例外。"
+   ]
   },
   {
    "name": "cangjie-freedom-in-complex-society",
@@ -169,8 +253,16 @@
    "one_line": "自由不是市场的赠品，是要制度去养的成就。",
    "desc": "当讨论自由与管制的关系时使用：两步——指出该项自由依赖哪些制度条件（法治、保障、公共品）、再看放松管制是否反而侵蚀了这些条件；判据是「制度条件一条＋侵蚀判断一句」。不适用于纯权利宣示（不涉制度条件）。英文触发：freedom is an institutional achievement.",
    "chapter": "终章",
-   "tags": ["polanyi", "freedom", "institutions", "cangjie"],
-   "related": ["cangjie-fascism-as-outcome", "cangjie-embeddedness"],
+   "tags": [
+    "polanyi",
+    "freedom",
+    "institutions",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-fascism-as-outcome",
+    "cangjie-embeddedness"
+   ],
    "r": "解析稿据核心立论 ⑧指出：出路在于复杂社会中的自由——自由不是市场的附赠品，而是需要社会制度来承载的文明成就（终章〔锚点〕）。",
    "i": "没有制度的自由，只对有力气的人成立。",
    "a1": "解析稿以「复杂社会中的自由」为全书出路（⑧）。",
@@ -183,7 +275,11 @@
    "out": "条件＋判断。",
    "stop": "当讨论为纯权利宣示（不涉制度可行性），停止条件分析，进入规范论证。",
    "b": "★终章论旨依解析稿（⑧）★。",
-   "discipline": ["R 段已标锚点。", "须列条件。", "须留宣示例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须列条件。",
+    "须留宣示例外。"
+   ]
   },
   {
    "name": "cangjie-policy-origin-tracing",
@@ -191,8 +287,16 @@
    "one_line": "别只看政策写了什么，看它是被谁逼出来的。",
    "desc": "当分析一项制度/政策的产生时使用：三步——追溯其政治起源（哪股力量推动）、描述社会反应的结构（谁受损、谁组织起来）、诊断运动僵局；判据是「起源一条＋反应结构一句＋僵局诊断一句」。不适用于纯文本法律解释。英文触发：trace policy to its political origins.",
    "chapter": "层级价值；第三篇",
-   "tags": ["polanyi", "method", "institutions", "cangjie"],
-   "related": ["cangjie-double-movement", "cangjie-designed-laissez-faire"],
+   "tags": [
+    "polanyi",
+    "method",
+    "institutions",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-double-movement",
+    "cangjie-designed-laissez-faire"
+   ],
    "r": "解析稿据层级价值指出：进阶者可获得一套历史制度分析工艺——「从政策的政治起源、社会反应的结构、运动的僵局诊断制度变迁」（层级价值〔应用〕）。",
    "i": "一条法规背后，通常站着一群被逼急的人。",
    "a1": "解析稿把此工艺列为进阶价值（层级价值）。",
@@ -206,7 +310,45 @@
    "out": "起源＋结构＋僵局。",
    "stop": "当工作为纯法条解释（不问成因），停止起源追溯，改做文义与体系解释。",
    "b": "★三要素依解析稿所列（层级价值）★。",
-   "discipline": ["R 段已标锚点。", "须追起源。", "须留法条例外。"]
+   "discipline": [
+    "R 段已标锚点。",
+    "须追起源。",
+    "须留法条例外。"
+   ]
+  },
+  {
+   "name": "cangjie-hundred-years-peace",
+   "title": "百年和平为何终结",
+   "one_line": "一个靠金本位和势力均衡撑着的和平，塌起来是连锁的。",
+   "desc": "当分析一次国际秩序崩解时使用：三步——列出支撑和平的机制、指出其中一环失效如何传导、再看崩解后的替代（保护主义、对抗、战争）；判据是「机制三条以内＋传导一句＋替代一句」。不适用于单边冲突的事件归因。英文触发：why the hundred years peace collapsed.",
+   "chapter": "第一篇",
+   "tags": [
+    "polanyi",
+    "order",
+    "collapse",
+    "cangjie"
+   ],
+   "related": [
+    "cangjie-four-pillars",
+    "cangjie-fascism-as-outcome"
+   ],
+   "i": "和平不是没出事，是几根柱子刚好都没断。",
+   "a1": "解析稿据结构指出：第一篇处理国际体系（百年和平与 1920—30 年代）（写作处境与版本史；核心立论 ①〔锚点〕）。",
+   "a2": "做国际关系分析；做经济史；做危机复盘；做宏观研判。",
+   "e": [
+    "列机制",
+    "述传导",
+    "述替代",
+    "判一句：这次是从哪一环开始塌的"
+   ],
+   "out": "机制＋传导＋替代。",
+   "stop": "当分析为单边冲突的事件归因（不涉体系），停止体系崩解分析，改做事件因果梳理。",
+   "b": "★1920—30 年代与篇次依解析稿结构说明（合规说明〔锚点〕）★。",
+   "discipline": [
+    "R 段已标锚点。",
+    "须述传导。",
+    "须留单边例外。"
+   ]
   }
  ]
 }
