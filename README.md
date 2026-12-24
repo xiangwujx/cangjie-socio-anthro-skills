@@ -17,7 +17,7 @@
 | 9 | 克洛德·列维-施特劳斯《结构人类学》 | 已蒸馏 10 张 | `books/p009-jie-gou-ren-lei-xue/` |
 | 10 | 列维-布留尔《原始思维》 | 已蒸馏 9 张 | `books/p010-yuan-shi-si-wei/` |
 | 11 | 卡尔·曼海姆《意识形态与乌托邦》 | 已蒸馏 9 张 | `books/p011-yi-shi-xing-tai-yu-wu-tuo/` |
-| 12 | 卡尔·波兰尼《大转型》 | 待蒸馏 | `books/p012-da-zhuan-xing/` |
+| 12 | 卡尔·波兰尼《大转型》 | 已蒸馏 9 张 | `books/p012-da-zhuan-xing/` |
 | 13 | 古斯塔夫·勒庞《乌合之众：大众心理研究》 | 待蒸馏 | `books/p013-wu-he-zhi-zhong-da-zhong/` |
 | 14 | 土居健郎《「依赖」的构造》 | 待蒸馏 | `books/p014-yi-lai-de-gou-zao/` |
 | 15 | 埃文斯—普里查德《努尔人》 | 待蒸馏 | `books/p015-nu-er-ren/` |
