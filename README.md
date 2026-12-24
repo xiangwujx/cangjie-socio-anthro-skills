@@ -75,8 +75,8 @@
 | 67 | 雷蒙·阿隆《知识分子的鸦片》 | 已蒸馏 9 张 | `books/p067-zhi-shi-fen-zi-de-ya-pian/` |
 | 68 | 雷蒙德·威廉斯《文化与社会》 | 已蒸馏 9 张 | `books/p068-wen-hua-yu-she-hui/` |
 | 69 | 霍华德·索尔·贝克尔《局外人：越轨的社会学研究》 | 待蒸馏 | `books/p069-ju-wai-ren-yue-gui-de-she/` |
-| 70 | 马克斯·韦伯《中国的宗教》 | 待蒸馏 | `books/p070-zhong-guo-de-zong-jiao/` |
-| 71 | 马克斯·韦伯《学术与政治》 | 待蒸馏 | `books/p071-xue-shu-yu-zheng-zhi/` |
+| 70 | 马克斯·韦伯《中国的宗教》 | 已蒸馏 10 张 | `books/p070-zhong-guo-de-zong-jiao/` |
+| 71 | 马克斯·韦伯《学术与政治》 | 已蒸馏 10 张 | `books/p071-xue-shu-yu-zheng-zhi/` |
 | 72 | 马克斯·韦伯《新教伦理与资本主义精神》 | 待蒸馏 | `books/p072-xin-jiao-lun-li-yu-zi-ben/` |
 | 73 | 马克斯·韦伯《经济与社会》 | 待蒸馏 | `books/p073-jing-ji-yu-she-hui/` |
 | 74 | 马塞尔·莫斯《礼物》 | 待蒸馏 | `books/p074-li-wu/` |
