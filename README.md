@@ -116,9 +116,9 @@
 | 94 | 滋贺秀三《中国家族法原理》 | 已蒸馏 7 张 | `books/p094-zhong-guo-jia-zu-fa-yuan-li/` |
 | 95 | 爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》 | 已蒸馏 7 张 | `books/p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi/` |
 | 96 | 瞿同祖《中国法律与中国社会》 | 已蒸馏 7 张 | `books/p096-zhong-guo-fa-lv-yu-zhong-guo-she-hui/` |
-| 97 | 约瑟夫·拉兹《法律的权威》 | 待蒸馏 | `books/p097-fa-lv-de-quan-wei/` |
-| 98 | 约翰·奥斯丁《法理学的范围》 | 待蒸馏 | `books/p098-fa-li-xue-de-fan-wei/` |
-| 99 | 罗斯科·庞德《法律与道德》 | 待蒸馏 | `books/p099-fa-lv-yu-dao-de/` |
+| 97 | 约瑟夫·拉兹《法律的权威》 | 已蒸馏 7 张 | `books/p097-fa-lv-de-quan-wei/` |
+| 98 | 约翰·奥斯丁《法理学的范围》 | 已蒸馏 7 张 | `books/p098-fa-li-xue-de-fan-wei/` |
+| 99 | 罗斯科·庞德《法律与道德》 | 已蒸馏 7 张 | `books/p099-fa-lv-yu-dao-de/` |
 | 100 | 罗纳德·德沃金《法律帝国》 | 待蒸馏 | `books/p100-fa-lv-di-guo/` |
 | 101 | 罗纳德·德沃金《认真对待权利》 | 待蒸馏 | `books/p101-ren-zhen-dui-dai-quan-li/` |
 | 102 | 陈兴良《刑法的哲学》 | 待蒸馏 | `books/p102-xing-fa-de-zhe-xue/` |
