@@ -113,9 +113,9 @@
 | 91 | 查理·路易·孟德斯鸠《论法的精神》 | 已蒸馏 7 张 | `books/p091-lun-fa-de-jing-shen/` |
 | 92 | 汉斯·凯尔森《法与国家的一般理论》 | 已蒸馏 7 张 | `books/p092-fa-yu-guo-jia-de-yi-ban-li-lun/` |
 | 93 | 汉斯·凯尔森《纯粹法理论》 | 已蒸馏 7 张 | `books/p093-chun-cui-fa-li-lun/` |
-| 94 | 滋贺秀三《中国家族法原理》 | 待蒸馏 | `books/p094-zhong-guo-jia-zu-fa-yuan-li/` |
-| 95 | 爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》 | 待蒸馏 | `books/p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi/` |
-| 96 | 瞿同祖《中国法律与中国社会》 | 待蒸馏 | `books/p096-zhong-guo-fa-lv-yu-zhong-guo-she-hui/` |
+| 94 | 滋贺秀三《中国家族法原理》 | 已蒸馏 7 张 | `books/p094-zhong-guo-jia-zu-fa-yuan-li/` |
+| 95 | 爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》 | 已蒸馏 7 张 | `books/p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi/` |
+| 96 | 瞿同祖《中国法律与中国社会》 | 已蒸馏 7 张 | `books/p096-zhong-guo-fa-lv-yu-zhong-guo-she-hui/` |
 | 97 | 约瑟夫·拉兹《法律的权威》 | 待蒸馏 | `books/p097-fa-lv-de-quan-wei/` |
 | 98 | 约翰·奥斯丁《法理学的范围》 | 待蒸馏 | `books/p098-fa-li-xue-de-fan-wei/` |
 | 99 | 罗斯科·庞德《法律与道德》 | 待蒸馏 | `books/p099-fa-lv-yu-dao-de/` |
