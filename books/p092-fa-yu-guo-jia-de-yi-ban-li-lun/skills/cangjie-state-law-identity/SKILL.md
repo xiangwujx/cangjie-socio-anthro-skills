@@ -5,7 +5,7 @@ description: |
 source_book: 汉斯·凯尔森《法与国家的一般理论》
 source_chapter: 第二编·国家论
 tags: [kelsen, doctrine, state, cangjie]
-related_skills: [cangjie-against-dualism, cangjie-two-books-structure]
+related_skills: [cangjie-anti-natural-law, cangjie-two-books-structure]
 ---
 
 # 国家与法的同一性
@@ -51,7 +51,7 @@ related_skills: [cangjie-against-dualism, cangjie-two-books-structure]
 
 ## 相关 Skills
 
-- `cangjie-against-dualism`
+- `cangjie-anti-natural-law`
 - `cangjie-two-books-structure`
 
 ## 审计信息
