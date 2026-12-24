@@ -21,8 +21,8 @@
 | 13 | 古斯塔夫·勒庞《乌合之众：大众心理研究》 | 待蒸馏 | `books/p013-wu-he-zhi-zhong-da-zhong/` |
 | 14 | 土居健郎《「依赖」的构造》 | 待蒸馏 | `books/p014-yi-lai-de-gou-zao/` |
 | 15 | 埃文斯—普里查德《努尔人》 | 待蒸馏 | `books/p015-nu-er-ren/` |
-| 16 | 埃米尔·涂尔干《社会分工论》 | 待蒸馏 | `books/p016-she-hui-fen-gong-lun/` |
-| 17 | 埃米尔·涂尔干《自杀论》 | 待蒸馏 | `books/p017-zi-sha-lun/` |
+| 16 | 埃米尔·涂尔干《社会分工论》 | 已蒸馏 9 张 | `books/p016-she-hui-fen-gong-lun/` |
+| 17 | 埃米尔·涂尔干《自杀论》 | 已蒸馏 9 张 | `books/p017-zi-sha-lun/` |
 | 18 | 埃里克森、尼尔森《人类学简史》 | 待蒸馏 | `books/p018-ren-lei-xue-jian-shi/` |
 | 19 | 塔尔科特·帕森斯《社会行动的结构》 | 待蒸馏 | `books/p019-she-hui-xing-dong-de-jie-gou/` |
 | 20 | 多琳·马西《为了空间》 | 待蒸馏 | `books/p020-wei-le-kong-jian/` |
