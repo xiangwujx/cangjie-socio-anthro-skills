@@ -101,9 +101,9 @@
 | 79 | H. L. A. 哈特《法律的概念》 | 已蒸馏 7 张 | `books/p079-fa-lv-de-gai-nian/` |
 | 80 | 亨利·梅因《古代法》 | 已蒸馏 7 张 | `books/p080-gu-dai-fa/` |
 | 81 | 克劳斯·罗克辛《德国刑法学总论》 | 已蒸馏 7 张 | `books/p081-de-guo-xing-fa-xue-zong-lun/` |
-| 82 | 切萨雷·贝卡里亚《论犯罪与刑罚》 | 待蒸馏 | `books/p082-lun-fan-zui-yu-xing-fa/` |
-| 83 | 哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》 | 待蒸馏 | `books/p083-fa-lv-yu-ge-ming-xi-fang-fa-lv-chuan-tong-de-xing-cheng/` |
-| 84 | 布鲁斯·阿克曼《自由国家与社会正义》 | 待蒸馏 | `books/p084-zi-you-guo-jia-yu-she-hui-zheng-yi/` |
+| 82 | 切萨雷·贝卡里亚《论犯罪与刑罚》 | 已蒸馏 7 张 | `books/p082-lun-fan-zui-yu-xing-fa/` |
+| 83 | 哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》 | 已蒸馏 8 张 | `books/p083-fa-lv-yu-ge-ming-xi-fang-fa-lv-chuan-tong-de-xing-cheng/` |
+| 84 | 布鲁斯·阿克曼《自由国家与社会正义》 | 已蒸馏 7 张 | `books/p084-zi-you-guo-jia-yu-she-hui-zheng-yi/` |
 | 85 | 弗里德里希·萨维尼《论立法与法理学的当代使命》 | 待蒸馏 | `books/p085-lun-li-fa-yu-fa-li-xue-di-dang-dai-shi-ming/` |
 | 86 | 张明楷《刑法学》 | 待蒸馏 | `books/p086-xing-fa-xue/` |
 | 87 | 朗·富勒《法律的道德性》 | 待蒸馏 | `books/p087-fa-lv-de-dao-de-xing/` |
