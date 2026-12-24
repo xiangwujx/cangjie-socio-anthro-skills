@@ -33,7 +33,7 @@
 | 25 | 安东尼·吉登斯《社会的构成》 | 已蒸馏 9 张 | `books/p025-she-hui-de-gou-cheng/` |
 | 26 | 安德鲁·阿伯特《攸关时间：论理论与方法》 | 已蒸馏 9 张 | `books/p026-you-guan-shi-jian-lun-li/` |
 | 27 | 尤尔根·哈贝马斯《交往行动理论》 | 待蒸馏 | `books/p027-jiao-wang-xing-dong-li-lun/` |
-| 28 | 尤瓦尔·赫拉利《人类简史：从动物到上帝》 | 待蒸馏 | `books/p028-ren-lei-jian-shi-cong-dong/` |
+| 28 | 尤瓦尔·赫拉利《人类简史：从动物到上帝》 | 已蒸馏 9 张 | `books/p028-ren-lei-jian-shi-cong-dong/` |
 | 29 | 尼克拉斯·卢曼《社会的社会》 | 待蒸馏 | `books/p029-she-hui-de-she-hui/` |
 | 30 | 布罗尼斯拉夫·马林诺夫斯基《西太平洋上的航海者》 | 待蒸馏 | `books/p030-xi-tai-ping-yang-shang-de/` |
 | 31 | 布迪厄、帕斯隆《再生产》 | 待蒸馏 | `books/p031-zai-sheng-chan/` |
