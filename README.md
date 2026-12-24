@@ -121,5 +121,5 @@
 | 99 | 罗斯科·庞德《法律与道德》 | 已蒸馏 7 张 | `books/p099-fa-lv-yu-dao-de/` |
 | 100 | 罗纳德·德沃金《法律帝国》 | 已蒸馏 7 张 | `books/p100-fa-lv-di-guo/` |
 | 101 | 罗纳德·德沃金《认真对待权利》 | 已蒸馏 7 张 | `books/p101-ren-zhen-dui-dai-quan-li/` |
-| 102 | 陈兴良《刑法的哲学》 | 已蒸馏 6 张 | `books/p102-xing-fa-de-zhe-xue/` |
+| 102 | 陈兴良《刑法的哲学》 | 已蒸馏 7 张 | `books/p102-xing-fa-de-zhe-xue/` |
 | 103 | 黄宗智《民事审判与民间调解》 | 已蒸馏 7 张 | `books/p103-min-shi-shen-pan-yu-min-jian-tiao-jie/` |

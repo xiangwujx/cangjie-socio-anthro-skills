@@ -1,6 +1,6 @@
 # 仓颉社会学与人类学 Skill 总索引
 
-共 78 册，按文件名字序编为 p001–p078。各册索引随蒸馏进度建立。
+共 103 册：社会学与人类学 78 册（p001–p078，按文件名字序编）；法学卷 25 册（p079–p103，另见下文分节）。各册索引随蒸馏进度建立。
 
 - **中根千枝《纵式社会的人际关系》** → [书目索引](books/p001-zong-shi-she-hui-de-ren-ji/SKILL-INDEX.md)
 - **乔治·布朗、蒂里尔·哈里斯《抑郁的社会起源》** → [书目索引](books/p002-yi-yu-de-she-hui-qi-yuan/SKILL-INDEX.md)
@@ -80,3 +80,33 @@
 - **马歇尔·萨林斯《附魅世界的新科学》** → [书目索引](books/p076-fu-mei-shi-jie-de-xin-ke-xue/SKILL-INDEX.md)
 - **鲁思·本尼迪克特《文化模式》** → [书目索引](books/p077-wen-hua-mo-shi/SKILL-INDEX.md)
 - **鲁思·本尼迪克特《菊与刀》** → [书目索引](books/p078-ju-yu-dao/SKILL-INDEX.md)
+
+## 法学卷（25 册，p079–p103）
+
+本卷 2026-12-24 并入，源稿为「名著简牍·法学」目录；上列 78 册索引不因本卷改动。
+
+- **H. L. A. 哈特《法律的概念》** → [书目索引](books/p079-fa-lv-de-gai-nian/SKILL-INDEX.md)
+- **亨利·梅因《古代法》** → [书目索引](books/p080-gu-dai-fa/SKILL-INDEX.md)
+- **克劳斯·罗克辛《德国刑法学总论》** → [书目索引](books/p081-de-guo-xing-fa-xue-zong-lun/SKILL-INDEX.md)
+- **切萨雷·贝卡里亚《论犯罪与刑罚》** → [书目索引](books/p082-lun-fan-zui-yu-xing-fa/SKILL-INDEX.md)
+- **哈罗德·J·伯尔曼《法律与革命：西方法律传统的形成》** → [书目索引](books/p083-fa-lv-yu-ge-ming-xi-fang-fa-lv-chuan-tong-de-xing-cheng/SKILL-INDEX.md)
+- **布鲁斯·阿克曼《自由国家与社会正义》** → [书目索引](books/p084-zi-you-guo-jia-yu-she-hui-zheng-yi/SKILL-INDEX.md)
+- **弗里德里希·萨维尼《论立法与法理学的当代使命》** → [书目索引](books/p085-lun-li-fa-yu-fa-li-xue-di-dang-dai-shi-ming/SKILL-INDEX.md)
+- **张明楷《刑法学》** → [书目索引](books/p086-xing-fa-xue/SKILL-INDEX.md)
+- **朗·富勒《法律的道德性》** → [书目索引](books/p087-fa-lv-de-dao-de-xing/SKILL-INDEX.md)
+- **李·安妮·芬内尔《片与块：法律与生活中的分割与聚合》** → [书目索引](books/p088-pian-yu-kuai-fa-lv-yu-sheng-huo-zhong-de-fen-ge-yu-ju-he/SKILL-INDEX.md)
+- **杰里米·边沁《道德与立法原理引论》** → [书目索引](books/p089-dao-de-yu-li-fa-yuan-li-yin-lun/SKILL-INDEX.md)
+- **查士丁尼一世（编纂）《民法大全》** → [书目索引](books/p090-min-fa-da-quan/SKILL-INDEX.md)
+- **查理·路易·孟德斯鸠《论法的精神》** → [书目索引](books/p091-lun-fa-de-jing-shen/SKILL-INDEX.md)
+- **汉斯·凯尔森《法与国家的一般理论》** → [书目索引](books/p092-fa-yu-guo-jia-de-yi-ban-li-lun/SKILL-INDEX.md)
+- **汉斯·凯尔森《纯粹法理论》** → [书目索引](books/p093-chun-cui-fa-li-lun/SKILL-INDEX.md)
+- **滋贺秀三《中国家族法原理》** → [书目索引](books/p094-zhong-guo-jia-zu-fa-yuan-li/SKILL-INDEX.md)
+- **爱德华·塞缪尔·考文《美利坚合众国宪法：分析与解释》** → [书目索引](books/p095-mei-li-jian-he-zhong-guo-xian-fa-fen-xi-yu-jie-shi/SKILL-INDEX.md)
+- **瞿同祖《中国法律与中国社会》** → [书目索引](books/p096-zhong-guo-fa-lv-yu-zhong-guo-she-hui/SKILL-INDEX.md)
+- **约瑟夫·拉兹《法律的权威》** → [书目索引](books/p097-fa-lv-de-quan-wei/SKILL-INDEX.md)
+- **约翰·奥斯丁《法理学的范围》** → [书目索引](books/p098-fa-li-xue-de-fan-wei/SKILL-INDEX.md)
+- **罗斯科·庞德《法律与道德》** → [书目索引](books/p099-fa-lv-yu-dao-de/SKILL-INDEX.md)
+- **罗纳德·德沃金《法律帝国》** → [书目索引](books/p100-fa-lv-di-guo/SKILL-INDEX.md)
+- **罗纳德·德沃金《认真对待权利》** → [书目索引](books/p101-ren-zhen-dui-dai-quan-li/SKILL-INDEX.md)
+- **陈兴良《刑法的哲学》** → [书目索引](books/p102-xing-fa-de-zhe-xue/SKILL-INDEX.md)
+- **黄宗智《民事审判与民间调解》** → [书目索引](books/p103-min-shi-shen-pan-yu-min-jian-tiao-jie/SKILL-INDEX.md)
