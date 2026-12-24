@@ -78,7 +78,7 @@
 | 70 | 马克斯·韦伯《中国的宗教》 | 已蒸馏 10 张 | `books/p070-zhong-guo-de-zong-jiao/` |
 | 71 | 马克斯·韦伯《学术与政治》 | 已蒸馏 10 张 | `books/p071-xue-shu-yu-zheng-zhi/` |
 | 72 | 马克斯·韦伯《新教伦理与资本主义精神》 | 待蒸馏 | `books/p072-xin-jiao-lun-li-yu-zi-ben/` |
-| 73 | 马克斯·韦伯《经济与社会》 | 待蒸馏 | `books/p073-jing-ji-yu-she-hui/` |
+| 73 | 马克斯·韦伯《经济与社会》 | 已蒸馏 10 张 | `books/p073-jing-ji-yu-she-hui/` |
 | 74 | 马塞尔·莫斯《礼物》 | 待蒸馏 | `books/p074-li-wu/` |
 | 75 | 马文·哈里斯《文化唯物主义》 | 待蒸馏 | `books/p075-wen-hua-wei-wu-zhu-yi/` |
 | 76 | 马歇尔·萨林斯《附魅世界的新科学》 | 待蒸馏 | `books/p076-fu-mei-shi-jie-de-xin-ke-xue/` |
