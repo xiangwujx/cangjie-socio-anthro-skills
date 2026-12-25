@@ -1,7 +1,7 @@
 ---
 name: cangjie-draw-two-maps
 description: |
-  当一个组织沟通不畅但说不清原因时使用：三步——画纵序图（同一场所内的位次链）、画横联图（跨场所同类岗位的连线）、标出两条线互不穿越的断点；判据是「两图各一张＋断点三处＋一句解释」。不适用于规模极小（少于五人）的团队。英文触发：draw the vertical sequence map and the horizontal tie map, then find the breaks.
+  当一个组织沟通不畅但说不清原因时使用：三步——画纵序图（同一场所内的位次链）、画横联图（跨场所同类岗位的连线）、标出两条线互不穿越的断点；判据是「两图各一张＋断点三处＋一句解释」。不宜仅凭团队人数决定是否使用；当组织关系过于简单、无法形成稳定的纵序与横联结构时，应改用职责访谈。英文触发：draw the vertical sequence map and the horizontal tie map, then find the breaks.
 source_book: 中根千枝《纵式社会的人际关系》
 source_chapter: 第四章；表1 第4层
 tags: [nakane, method, structure-map, cangjie]
@@ -22,7 +22,7 @@ related_skills: [cangjie-tate-sequence, cangjie-faction]
 
 ## A1 — 原著中的应用
 
-解析稿以「指其断处」为该方法的检验标准（表1 第4层）。
+解析稿转述表1第4层，明确要求掌握结构法、比较法、类型法，并能在组织内绘制纵序图与横联图、指出断点。这是目前可定位到的原著方法性要求；但本卡的「断点三处」及少于五人停止使用等规则是解析者新增，不能归为原著规定。
 
 ## A2 — 触发场景
 
@@ -37,7 +37,7 @@ related_skills: [cangjie-tate-sequence, cangjie-faction]
 
 **预期产出**：两图＋断点。
 
-**判停条件**：当团队少于五人（结构趋平），停止双图法，改做口头职责对齐。
+**判停条件**：当实际组织中不存在可辨识的纵序关系或跨场所横向联结时，停止绘图，改用访谈或流程追踪。
 
 ## B — 边界
 
